@@ -27,7 +27,7 @@ def collect_one(platform: str, market: str, session: PoliteSession) -> tuple[lis
         log.warning("%s %s store collection failed: %s", platform, market, exc)
     try:
         return tracker.collect(platform, market), "tracker"
-    except FileNotFoundError as exc:
+    except Exception as exc:  # noqa: BLE001 - log the gap rather than crash the whole run
         log.warning("%s %s no tracker fallback: %s", platform, market, exc)
         return [], "missing"
 
