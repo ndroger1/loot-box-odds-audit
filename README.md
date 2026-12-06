@@ -4,7 +4,22 @@ An empirical audit of how top-grossing video games show loot box odds to players
 
 SDS 570 capstone, Arizona State University.
 
-> **Status:** setting up. Headline findings, figures, and links to the dataset, manuscript, policy brief, and explainer will be added here as they are finished.
+> **Status (22 November 2026): full draft for peer review, with pilot results.** The collection, coding and analysis pipeline is built and tested. Only the **iPhone App Store** has been collected so far, as a pilot. The other stores are on hold pending a ruling on their terms of use (`config/terms_review.md`). The publisher-website crawl, hand-coded validation and the Public Disclosure Index come next.
+>
+> - **Full draft** (manuscript, policy brief, lay narrative, explainer): [`drafts/Nick_Rogers_Capstone_Full_Draft.docx`](drafts/Nick_Rogers_Capstone_Full_Draft.docx), built from the Markdown files in `drafts/`
+> - **Pilot analysis:** `notebooks/06_pilot_app_store.ipynb`, `analysis/pilot.py`, `data/processed/pilot_*`
+
+## Pilot findings (App Store listings only, provisional)
+
+Top 50 grossing iPhone games in each market, collected 22 November 2026 (200 title–market units). Automated codes, not yet validated.
+
+![App Store pilot: store-listing signals by market](figures/pilot_fig1_store_signals_by_market.png)
+
+- **No listing in any market showed loot box odds.** Odds, where they exist, are in the game or on publisher sites, which come next.
+- **Apple's "Loot Boxes" advisory** appeared on 60% of top games in the UK, 56% in the US and 68% in Belgium, where paid loot boxes are formally banned. It is identical for the same game across markets, and Korean listings don't show it.
+- **Publishers' own descriptions** declared loot boxes more often in the UK (32%) and Belgium (40%) than in the US (18%). Four games declared them in the UK and Belgium but not in the US.
+- **Korean listings** used the statute's "contains probability-type items" notice (5 of 50), without giving rates.
+- **All 50 Belgian listings were in English.** This may be an artefact of querying without a language parameter; the next run will check.
 
 ## Research questions
 
@@ -36,7 +51,8 @@ SDS 570 capstone, Arizona State University.
 | `codebook/` | Codebook, keyword dictionary, validation report, rule-revision log |
 | `notebooks/` | Analysis notebooks, numbered and run in order |
 | `figures/` | Figures used in the manuscript and site |
-| `manuscript/` | Journal manuscript |
+| `manuscript/` | Journal manuscript (ACM `acmart` LaTeX) and verified references (`refs.bib`) |
+| `drafts/` | Peer-review draft: Markdown sources and the built Word document |
 | `brief/` | Policy brief for the FTC Bureau of Consumer Protection |
 | `site/` | GitHub Pages site: summary, searchable results table, explainer |
 

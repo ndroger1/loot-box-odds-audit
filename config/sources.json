@@ -6,7 +6,8 @@
     "chart_note": "Apple's legacy iTunes RSS top-grossing feed, games genre (6014). Apple has retired some legacy feeds; if this returns nothing, use a chart tracker export (see config/README.md).",
     "lookup_url": "https://itunes.apple.com/lookup",
     "verified": false,
-    "terms_allow_automation": null
+    "terms_allow_automation": true,
+    "terms_note": "PILOT ONLY: unlocked by Nick on 2026-11-22 for the peer-review draft (Apple's public Lookup API and RSS feed, at Apple's stated rate limit). Pending Shawn's answer; see config/terms_review.md."
   },
 
   "steam": {

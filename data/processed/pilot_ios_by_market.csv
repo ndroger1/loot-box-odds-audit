@@ -1,0 +1,5 @@
+market,regime,n_charted,n_collected,apple_lootbox_advisory_yes,apple_lootbox_advisory_n,apple_lootbox_advisory_share,desc_lootbox_terms_yes,desc_lootbox_terms_n,desc_lootbox_terms_share,desc_odds_mention_yes,desc_odds_mention_n,desc_odds_mention_share,desc_odds_numeric_yes,desc_odds_numeric_n,desc_odds_numeric_share,description_in_market_language_yes,description_in_market_language_n,description_in_market_language_share
+KR,legal_mandate,50,50,0,50,0.0,6,50,0.12,5,50,0.1,0,50,0.0,50,50,1.0
+GB,self_regulation,50,50,30,50,0.6,16,50,0.32,0,50,0.0,0,50,0.0,50,50,1.0
+US,enforcement_based,50,50,28,50,0.56,9,50,0.18,0,50,0.0,0,50,0.0,50,50,1.0
+BE,ban,50,50,34,50,0.68,20,50,0.4,0,50,0.0,0,50,0.0,0,50,0.0
