@@ -1,0 +1,421 @@
+{
+  "apple_lootbox_advisory": {
+    "markets": [
+      "GB",
+      "US",
+      "BE"
+    ],
+    "across_markets": {
+      "statistic": 1.5742128935532236,
+      "p_value": 0.5013749312534374,
+      "n_iter": 20000,
+      "table_shape": [
+        3,
+        2
+      ]
+    },
+    "same_title": {
+      "n_titles": 29,
+      "titles_that_differ": 0,
+      "yes_by_market": {
+        "GB": 18,
+        "US": 18,
+        "BE": 18
+      },
+      "differing_titles": {}
+    }
+  },
+  "desc_lootbox_terms": {
+    "markets": [
+      "KR",
+      "GB",
+      "US",
+      "BE"
+    ],
+    "across_markets": {
+      "statistic": 12.922752993814974,
+      "p_value": 0.0050997450127493625,
+      "n_iter": 20000,
+      "table_shape": [
+        4,
+        2
+      ]
+    },
+    "same_title": {
+      "n_titles": 16,
+      "titles_that_differ": 5,
+      "yes_by_market": {
+        "KR": 1,
+        "GB": 6,
+        "US": 2,
+        "BE": 6
+      },
+      "differing_titles": {
+        "\uac00\uc2ed\ud558\ubc84: \ud569\uc131 & \uc2a4\ud1a0\ub9ac \uac8c\uc784": {
+          "KR": 0,
+          "GB": 1,
+          "US": 0,
+          "BE": 1
+        },
+        "WOS: \ud654\uc774\ud2b8\uc544\uc6c3 \uc11c\ubc14\uc774\ubc8c": {
+          "KR": 0,
+          "GB": 1,
+          "US": 0,
+          "BE": 1
+        },
+        "\ub77c\uc2a4\ud2b8 \uc6cc: \uc11c\ubc14\uc774\ubc8c": {
+          "KR": 0,
+          "GB": 1,
+          "US": 0,
+          "BE": 1
+        },
+        "Disney Solitaire \ub514\uc988\ub2c8 \uc194\ub9ac\ud14c\uc5b4": {
+          "KR": 0,
+          "GB": 1,
+          "US": 1,
+          "BE": 1
+        },
+        "\ud0b9\uc0f7:Kingshot": {
+          "KR": 0,
+          "GB": 1,
+          "US": 0,
+          "BE": 1
+        }
+      },
+      "Q": 13.105263157894736,
+      "p_value": 0.004414410215691481
+    }
+  },
+  "desc_odds_mention": {
+    "markets": [
+      "KR",
+      "GB",
+      "US",
+      "BE"
+    ],
+    "across_markets": {
+      "statistic": 15.384615384615385,
+      "p_value": 0.0036998150092495377,
+      "n_iter": 20000,
+      "table_shape": [
+        4,
+        2
+      ]
+    },
+    "same_title": {
+      "n_titles": 16,
+      "titles_that_differ": 1,
+      "yes_by_market": {
+        "KR": 1,
+        "GB": 0,
+        "US": 0,
+        "BE": 0
+      },
+      "differing_titles": {
+        "\ud14c\uc774\uc2a4\ud2f0 \ud2b8\ub808\ube14: \ud569\uc131 \uac8c\uc784": {
+          "KR": 1,
+          "GB": 0,
+          "US": 0,
+          "BE": 0
+        }
+      },
+      "Q": 3.0,
+      "p_value": 0.3916251762710877
+    }
+  },
+  "desc_odds_numeric": {
+    "markets": [
+      "KR",
+      "GB",
+      "US",
+      "BE"
+    ],
+    "across_markets": {
+      "statistic": NaN,
+      "p_value": NaN,
+      "n_iter": 0,
+      "table_shape": [
+        4,
+        1
+      ]
+    },
+    "same_title": {
+      "n_titles": 16,
+      "titles_that_differ": 0,
+      "yes_by_market": {
+        "KR": 0,
+        "GB": 0,
+        "US": 0,
+        "BE": 0
+      },
+      "differing_titles": {}
+    }
+  },
+  "any_lootbox_signal": {
+    "markets": [
+      "KR",
+      "GB",
+      "US",
+      "BE"
+    ],
+    "across_markets": {
+      "statistic": 48.779017184202594,
+      "p_value": 4.999750012499375e-05,
+      "n_iter": 20000,
+      "table_shape": [
+        4,
+        2
+      ]
+    },
+    "same_title": {
+      "n_titles": 16,
+      "titles_that_differ": 10,
+      "yes_by_market": {
+        "KR": 1,
+        "GB": 11,
+        "US": 11,
+        "BE": 11
+      },
+      "differing_titles": {
+        "Gardenscapes": {
+          "KR": 0,
+          "GB": 1,
+          "US": 1,
+          "BE": 1
+        },
+        "Homescapes": {
+          "KR": 0,
+          "GB": 1,
+          "US": 1,
+          "BE": 1
+        },
+        "Travel Town - \uacb0\ud569 \uc5b4\ub4dc\ubca4\ucc98": {
+          "KR": 0,
+          "GB": 1,
+          "US": 1,
+          "BE": 1
+        },
+        "\uac00\uc2ed\ud558\ubc84: \ud569\uc131 & \uc2a4\ud1a0\ub9ac \uac8c\uc784": {
+          "KR": 0,
+          "GB": 1,
+          "US": 1,
+          "BE": 1
+        },
+        "\ub85c\ube14\ub85d\uc2a4(Roblox)": {
+          "KR": 0,
+          "GB": 1,
+          "US": 1,
+          "BE": 1
+        },
+        "\uafc8\uc758 \ub9c8\uc744 (Township)": {
+          "KR": 0,
+          "GB": 1,
+          "US": 1,
+          "BE": 1
+        },
+        "WOS: \ud654\uc774\ud2b8\uc544\uc6c3 \uc11c\ubc14\uc774\ubc8c": {
+          "KR": 0,
+          "GB": 1,
+          "US": 1,
+          "BE": 1
+        },
+        "\ub77c\uc2a4\ud2b8 \uc6cc: \uc11c\ubc14\uc774\ubc8c": {
+          "KR": 0,
+          "GB": 1,
+          "US": 1,
+          "BE": 1
+        },
+        "Disney Solitaire \ub514\uc988\ub2c8 \uc194\ub9ac\ud14c\uc5b4": {
+          "KR": 0,
+          "GB": 1,
+          "US": 1,
+          "BE": 1
+        },
+        "\ud0b9\uc0f7:Kingshot": {
+          "KR": 0,
+          "GB": 1,
+          "US": 1,
+          "BE": 1
+        }
+      },
+      "Q": 30.0,
+      "p_value": 1.3800570312932553e-06
+    }
+  },
+  "description_in_market_language": {
+    "markets": [
+      "KR",
+      "GB",
+      "US",
+      "BE"
+    ],
+    "across_markets": {
+      "statistic": 200.0,
+      "p_value": 4.999750012499375e-05,
+      "n_iter": 20000,
+      "table_shape": [
+        4,
+        2
+      ]
+    },
+    "same_title": {
+      "n_titles": 16,
+      "titles_that_differ": 16,
+      "yes_by_market": {
+        "KR": 16,
+        "GB": 16,
+        "US": 16,
+        "BE": 0
+      },
+      "differing_titles": {
+        "Pok\u00e9mon GO": {
+          "KR": 1,
+          "GB": 1,
+          "US": 1,
+          "BE": 0
+        },
+        "Gardenscapes": {
+          "KR": 1,
+          "GB": 1,
+          "US": 1,
+          "BE": 0
+        },
+        "Homescapes": {
+          "KR": 1,
+          "GB": 1,
+          "US": 1,
+          "BE": 0
+        },
+        "\ub85c\uc584 \ub9e4\uce58 (Royal Match)": {
+          "KR": 1,
+          "GB": 1,
+          "US": 1,
+          "BE": 0
+        },
+        "Travel Town - \uacb0\ud569 \uc5b4\ub4dc\ubca4\ucc98": {
+          "KR": 1,
+          "GB": 1,
+          "US": 1,
+          "BE": 0
+        },
+        "\ub85c\uc584 \ud0b9\ub364 (Royal Kingdom)": {
+          "KR": 1,
+          "GB": 1,
+          "US": 1,
+          "BE": 0
+        },
+        "\uac00\uc2ed\ud558\ubc84: \ud569\uc131 & \uc2a4\ud1a0\ub9ac \uac8c\uc784": {
+          "KR": 1,
+          "GB": 1,
+          "US": 1,
+          "BE": 0
+        },
+        "\ub85c\ube14\ub85d\uc2a4(Roblox)": {
+          "KR": 1,
+          "GB": 1,
+          "US": 1,
+          "BE": 0
+        },
+        "\uce94\ub514\ud06c\ub7ec\uc26c\uc0ac\uac00": {
+          "KR": 1,
+          "GB": 1,
+          "US": 1,
+          "BE": 0
+        },
+        "\uafc8\uc758 \ub9c8\uc744 (Township)": {
+          "KR": 1,
+          "GB": 1,
+          "US": 1,
+          "BE": 0
+        },
+        "WOS: \ud654\uc774\ud2b8\uc544\uc6c3 \uc11c\ubc14\uc774\ubc8c": {
+          "KR": 1,
+          "GB": 1,
+          "US": 1,
+          "BE": 0
+        },
+        "\ub77c\uc2a4\ud2b8 \uc6cc: \uc11c\ubc14\uc774\ubc8c": {
+          "KR": 1,
+          "GB": 1,
+          "US": 1,
+          "BE": 0
+        },
+        "\ud14c\uc774\uc2a4\ud2f0 \ud2b8\ub808\ube14: \ud569\uc131 \uac8c\uc784": {
+          "KR": 1,
+          "GB": 1,
+          "US": 1,
+          "BE": 0
+        },
+        "Disney Solitaire \ub514\uc988\ub2c8 \uc194\ub9ac\ud14c\uc5b4": {
+          "KR": 1,
+          "GB": 1,
+          "US": 1,
+          "BE": 0
+        },
+        "\ubbf8\uc2a4\ud130\ub9ac \ud0c0\uc6b4: \ud569\uc131 \uac8c\uc784 (Mystery Town)": {
+          "KR": 1,
+          "GB": 1,
+          "US": 1,
+          "BE": 0
+        },
+        "\ud0b9\uc0f7:Kingshot": {
+          "KR": 1,
+          "GB": 1,
+          "US": 1,
+          "BE": 0
+        }
+      },
+      "Q": 48.0,
+      "p_value": 2.129480953603346e-10
+    }
+  },
+  "desc_lootbox_terms_excl_KR": {
+    "markets": [
+      "GB",
+      "US",
+      "BE"
+    ],
+    "across_markets": {
+      "statistic": 5.904761904761905,
+      "p_value": 0.05984700764961752,
+      "n_iter": 20000,
+      "table_shape": [
+        3,
+        2
+      ]
+    },
+    "same_title": {
+      "n_titles": 29,
+      "titles_that_differ": 4,
+      "yes_by_market": {
+        "GB": 11,
+        "US": 7,
+        "BE": 11
+      },
+      "differing_titles": {
+        "Gossip Harbor\u00ae: Merge & Story": {
+          "GB": 1,
+          "US": 0,
+          "BE": 1
+        },
+        "Whiteout Survival": {
+          "GB": 1,
+          "US": 0,
+          "BE": 1
+        },
+        "Last War:Survival": {
+          "GB": 1,
+          "US": 0,
+          "BE": 1
+        },
+        "Kingshot": {
+          "GB": 1,
+          "US": 0,
+          "BE": 1
+        }
+      },
+      "Q": 8.0,
+      "p_value": 0.018315638888734182
+    }
+  }
+}

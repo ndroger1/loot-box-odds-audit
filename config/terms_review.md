@@ -56,7 +56,7 @@ Quotes are short excerpts. Section numbers refer to the version read on 2026-11-
 
 - Clause relied on: _(copy here)_
 - Terms archive URL: _(paste here)_
-- Decision: _(true / false)_, date: ____, by: ____
+- Decision: **`true` for a pilot only**, 2026-11-22, by Nick. Unlocked for one pilot snapshot (top 50 grossing games in KR, GB, US, BE; Lookup API at 20 calls/min; contact given as the repo URL) so the peer-review draft has real data. Still pending Shawn's answer to question 1 below; if he says no, the pilot data are dropped and the App Store moves to a tracker.
 
 ---
 

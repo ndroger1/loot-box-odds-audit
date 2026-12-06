@@ -29,5 +29,11 @@ desktop.ini
 .vscode/
 .idea/
 
+# Interim files that hold full scraped text stay private, like data/raw
+data/interim/store_pages.jsonl
+data/interim/publisher_pages.jsonl
+data/interim/publisher_pages/
+data/interim/*.log
+
 # Colab data zip holds raw captures: private
 dist/
