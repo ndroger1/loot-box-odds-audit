@@ -27,8 +27,9 @@ def draw_sample(df: pd.DataFrame | None = None, frac: float = 0.2, seed: int = S
     if SAMPLE.exists():
         raise FileExistsError(f"{SAMPLE} exists; it may already be hand-coded. Move it before redrawing.")
     df = df if df is not None else pd.read_csv(PROCESSED / "coded_units.csv", dtype={"store_id": str})
-    sample = (df.groupby(["market", "platform"], group_keys=False)
-                .apply(lambda g: g.sample(n=max(1, int(round(len(g) * frac))), random_state=seed)))
+    # Sample each stratum separately. (groupby().apply() drops the grouping columns in pandas 3.)
+    sample = pd.concat([g.sample(n=max(1, int(round(len(g) * frac))), random_state=seed)
+                        for _, g in df.groupby(["market", "platform"])])
     cols = ["snapshot_date", "market", "platform", "rank", "title", "store_id", "evidence_refs", "odds_url"]
     sheet = sample[cols].copy()
     for code in CODES:
