@@ -54,7 +54,7 @@ pytest                  # offline checks, no network
 
 Run the notebooks in `notebooks/` in numeric order, top to bottom. Each one reads from the outputs of the one before it. The same steps can be run from the command line with `python run_pipeline.py <step>` (run it with no step to see the list).
 
-To run collection in Google Colab instead, use `notebooks/00_colab_setup.ipynb`. It saves results to your Google Drive; see `notebooks/README.md` for how to open it and its limits.
+To run the whole pipeline in Google Colab, upload `colab/LootBoxAudit_Colab.ipynb` (**File → Upload notebook**). It carries a copy of the code inside it, so it needs no GitHub access, and it saves results to your Google Drive. Rebuild it after changing the code, config or codebook with `python colab/build_colab.py` (add `--with-data` to also make a private `dist/lootaudit_data.zip` of collected data to upload). The older `notebooks/00_colab_setup.ipynb` clones the repo with a GitHub token instead.
 
 ## Data collection ethics
 
