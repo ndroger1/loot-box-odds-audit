@@ -59,7 +59,16 @@ def save_raw(content: str | bytes, *parts: str, suffix: str = ".html") -> Path:
 
 
 def relpath(path: Path) -> str:
-    return path.resolve().relative_to(ROOT).as_posix()
+    """Path relative to the repo root, without following symlinks.
+
+    In Colab, data/ is a symlink to Google Drive; resolve() would follow it
+    out of the repo, so try the unresolved absolute path first.
+    """
+    path = Path(os.path.abspath(path))
+    try:
+        return path.relative_to(ROOT).as_posix()
+    except ValueError:
+        return path.resolve().relative_to(ROOT).as_posix()
 
 
 def check_record(record: dict) -> dict:
