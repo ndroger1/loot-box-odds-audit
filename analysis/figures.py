@@ -8,10 +8,13 @@ Every figure has a title stating what it shows, labelled axes, and n.
 
 from __future__ import annotations
 
+import glob
+
 import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib import font_manager
 import numpy as np
 import pandas as pd
 from matplotlib.colors import ListedColormap
@@ -38,6 +41,30 @@ plt.rcParams.update({
     "axes.spines.right": False, "font.size": 10, "axes.titlesize": 12, "axes.titleweight": "bold",
 })
 
+# Titles from the KR charts are often in Korean (and some in Japanese or Chinese),
+# which DejaVu Sans can't draw. Matplotlib falls back glyph by glyph through the
+# font.family list, so add whichever CJK font this machine has after DejaVu Sans.
+CJK_FONTS = ["Noto Sans CJK KR", "Noto Sans CJK JP", "Noto Sans KR", "NanumGothic",
+             "Malgun Gothic", "Apple SD Gothic Neo", "AppleGothic"]
+CJK_FONT_FILES = ["/usr/share/fonts/**/NotoSansCJK*.tt[cf]", "/usr/share/fonts/**/NanumGothic*.ttf"]
+
+
+def use_cjk_fallback() -> list[str]:
+    """Register installed CJK fonts as fallbacks; returns the ones found (empty if none)."""
+    for pattern in CJK_FONT_FILES:  # fonts installed after matplotlib built its font cache
+        for path in glob.glob(pattern, recursive=True):
+            try:
+                font_manager.fontManager.addfont(path)
+            except (OSError, RuntimeError, ValueError):
+                pass
+    have = {f.name for f in font_manager.fontManager.ttflist}
+    found = [name for name in CJK_FONTS if name in have]
+    plt.rcParams["font.family"] = ["DejaVu Sans", *found]
+    return found
+
+
+CJK_FOUND = use_cjk_fallback()
+
 
 def _save(fig, name: str) -> list[str]:
     FIGURES.mkdir(parents=True, exist_ok=True)
@@ -50,8 +77,15 @@ def _save(fig, name: str) -> list[str]:
     return paths
 
 
-def _note(fig, text: str, y: float = -0.02) -> None:
-    fig.text(0.01, y, text, ha="left", va="top", fontsize=8, color=MUTED, wrap=True)
+def _note(fig, text: str, y: float = -0.02, ax=None, below_pts: float = 0) -> None:
+    """Footnote under the figure. With `ax`, it sits a fixed distance (in points) below
+    the axes, so it clears the tick labels however short the figure is."""
+    style = {"ha": "left", "va": "top", "fontsize": 8, "color": MUTED, "wrap": True}
+    if ax is None:
+        fig.text(0.01, y, text, **style)
+    else:
+        ax.annotate(text, xy=(0, 0), xycoords="axes fraction", xytext=(0, -below_pts),
+                    textcoords="offset points", annotation_clip=False, **style)
 
 
 def prevalence_by_platform(df: pd.DataFrame):
@@ -158,7 +192,7 @@ def same_title_heatmap(df: pd.DataFrame, max_titles: int = 40):
     ax.legend(handles, ["Odds disclosed", "Not disclosed"], frameon=False, loc="upper left",
               bbox_to_anchor=(1.02, 1))
     _note(fig, f"Titles with loot boxes and a known code in all four markets (n = {len(wide)} shown); "
-               "titles that differ between markets listed first.")
+               "titles that differ between markets listed first.", ax=ax, below_pts=40)
     return _save(fig, "fig4_same_title_across_markets")
 
 
