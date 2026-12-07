@@ -177,13 +177,15 @@ if str(REPO) not in sys.path:
 COMMIT = BUNDLE_INFO["commit"]
 print(f"Unpacked {BUNDLE_INFO['files']} files (commit {COMMIT}) into {REPO}")
 """),
-        md("## 4. Install the libraries\n\nTakes a minute or two. `jupyter` and `pytest` are skipped because Colab already has them (reinstalling a notebook server can break the session). Playwright's browser is only installed when `COLLECT` is ticked, because only the console store collectors use it."),
+        md("## 4. Install the libraries\n\nTakes a minute or two. `jupyter` and `pytest` are skipped because Colab already has them (reinstalling a notebook server can break the session). Playwright's browser is only installed when `COLLECT` is ticked, because only the console store collectors use it. A CJK font (Noto Sans CJK) is installed so Korean game titles show in the figures instead of empty boxes."),
         code("""
 import subprocess
 reqs = [l for l in (REPO / "requirements.txt").read_text().splitlines()
         if l.strip() and not l.startswith(("jupyter", "pytest", "#"))]
 (REPO / "colab_requirements.txt").write_text("\\n".join(reqs) + "\\n")
 subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", "-r", str(REPO / "colab_requirements.txt")], check=True)
+if IN_COLAB:  # Korean (and other CJK) game titles in the figures need a CJK font
+    subprocess.run("apt-get -qq install -y fonts-noto-cjk > /dev/null", shell=True, check=False)
 if COLLECT and IN_COLAB:
     subprocess.run("playwright install --with-deps chromium > /dev/null", shell=True, check=True)
     print("Playwright Chromium installed")

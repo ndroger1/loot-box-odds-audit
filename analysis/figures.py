@@ -8,10 +8,13 @@ Every figure has a title stating what it shows, labelled axes, and n.
 
 from __future__ import annotations
 
+import glob
+
 import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib import font_manager
 import numpy as np
 import pandas as pd
 from matplotlib.colors import ListedColormap
@@ -37,6 +40,30 @@ plt.rcParams.update({
     "grid.linewidth": 0.8, "axes.axisbelow": True, "axes.spines.top": False,
     "axes.spines.right": False, "font.size": 10, "axes.titlesize": 12, "axes.titleweight": "bold",
 })
+
+# Titles from the KR charts are often in Korean (and some in Japanese or Chinese),
+# which DejaVu Sans can't draw. Matplotlib falls back glyph by glyph through the
+# font.family list, so add whichever CJK font this machine has after DejaVu Sans.
+CJK_FONTS = ["Noto Sans CJK KR", "Noto Sans CJK JP", "Noto Sans KR", "NanumGothic",
+             "Malgun Gothic", "Apple SD Gothic Neo", "AppleGothic"]
+CJK_FONT_FILES = ["/usr/share/fonts/**/NotoSansCJK*.tt[cf]", "/usr/share/fonts/**/NanumGothic*.ttf"]
+
+
+def use_cjk_fallback() -> list[str]:
+    """Register installed CJK fonts as fallbacks; returns the ones found (empty if none)."""
+    for pattern in CJK_FONT_FILES:  # fonts installed after matplotlib built its font cache
+        for path in glob.glob(pattern, recursive=True):
+            try:
+                font_manager.fontManager.addfont(path)
+            except (OSError, RuntimeError, ValueError):
+                pass
+    have = {f.name for f in font_manager.fontManager.ttflist}
+    found = [name for name in CJK_FONTS if name in have]
+    plt.rcParams["font.family"] = ["DejaVu Sans", *found]
+    return found
+
+
+CJK_FOUND = use_cjk_fallback()
 
 
 def _save(fig, name: str) -> list[str]:
