@@ -63,6 +63,8 @@ def settings(markets: str = "") -> dict:
         "SCHEDULER_DISK_QUEUE": "scrapy.squeues.PickleFifoDiskQueue",
         "SCHEDULER_MEMORY_QUEUE": "scrapy.squeues.FifoMemoryQueue",
         "COOKIES_ENABLED": False,  # never log in, never keep a session
+        # Enforce max_pages_per_seed on requests already queued, not just on new links.
+        "DOWNLOADER_MIDDLEWARES": {"scrapers.publisher.spider.SeedPageCapMiddleware": 50},
         "FEEDS": {part_path(markets).as_posix(): {"format": "jsonlines", "encoding": "utf8", "overwrite": True}},
         "LOG_LEVEL": "INFO",
     }
