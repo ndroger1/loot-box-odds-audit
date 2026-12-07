@@ -77,8 +77,15 @@ def _save(fig, name: str) -> list[str]:
     return paths
 
 
-def _note(fig, text: str, y: float = -0.02) -> None:
-    fig.text(0.01, y, text, ha="left", va="top", fontsize=8, color=MUTED, wrap=True)
+def _note(fig, text: str, y: float = -0.02, ax=None, below_pts: float = 0) -> None:
+    """Footnote under the figure. With `ax`, it sits a fixed distance (in points) below
+    the axes, so it clears the tick labels however short the figure is."""
+    style = {"ha": "left", "va": "top", "fontsize": 8, "color": MUTED, "wrap": True}
+    if ax is None:
+        fig.text(0.01, y, text, **style)
+    else:
+        ax.annotate(text, xy=(0, 0), xycoords="axes fraction", xytext=(0, -below_pts),
+                    textcoords="offset points", annotation_clip=False, **style)
 
 
 def prevalence_by_platform(df: pd.DataFrame):
@@ -185,7 +192,7 @@ def same_title_heatmap(df: pd.DataFrame, max_titles: int = 40):
     ax.legend(handles, ["Odds disclosed", "Not disclosed"], frameon=False, loc="upper left",
               bbox_to_anchor=(1.02, 1))
     _note(fig, f"Titles with loot boxes and a known code in all four markets (n = {len(wide)} shown); "
-               "titles that differ between markets listed first.")
+               "titles that differ between markets listed first.", ax=ax, below_pts=40)
     return _save(fig, "fig4_same_title_across_markets")
 
 
