@@ -1,7 +1,7 @@
 # SDS 570 Capstone: Full Draft for Peer Review
 
 **Nick Rogers · Arizona State University · Loot Box Odds Disclosure Audit**
-**Repository:** https://github.com/ndroger1/loot-box-odds-audit (private for now; I'll add you as a collaborator or share a copy)
+**Repository:** https://github.com/ndroger1/loot-box-odds-audit (public)
 
 ## Note to my reviewer
 
