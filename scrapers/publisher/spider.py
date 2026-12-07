@@ -16,6 +16,7 @@ import re
 from urllib.parse import urldefrag
 
 import scrapy
+from scrapy.exceptions import IgnoreRequest
 
 from coding.dictionary import find_terms
 
@@ -29,6 +30,31 @@ SKIP_EXT = re.compile(r"\.(jpg|jpeg|png|gif|webp|svg|mp4|webm|zip|exe|dmg|apk|cs
 MAX_TEXT = 200_000
 
 
+class SeedPageCapMiddleware:
+    """Drop queued requests for a seed and market once it has reached its page cap.
+
+    The spider stops adding links at the cap, but breadth-first crawling queues
+    many links before the cap is reached; without this they would all still be
+    downloaded, and one site could keep a market's crawl running for hours.
+    """
+
+    def __init__(self, crawler):
+        self.crawler = crawler
+
+    @classmethod
+    def from_crawler(cls, crawler):
+        return cls(crawler)
+
+    def process_request(self, request, spider=None):
+        spider = spider or self.crawler.spider
+        meta = request.meta
+        if "seed_id" not in meta or not hasattr(spider, "cap_reached"):
+            return None  # robots.txt and other non-seed requests
+        if spider.cap_reached(meta["seed_id"], meta["market"]):
+            raise IgnoreRequest(f"page cap reached for {meta['seed_id']} ({meta['market']})")
+        return None
+
+
 class PublisherSpider(scrapy.Spider):
     name = "publisher"
 
@@ -37,6 +63,14 @@ class PublisherSpider(scrapy.Spider):
         self.markets = markets.split(",") if markets else list(MARKETS)
         self.max_pages = int(max_pages_per_seed)
         self.page_counts: dict[tuple, int] = {}
+
+    def cap_reached(self, seed_id: str, market: str) -> bool:
+        return self.page_counts.get((seed_id, market), 0) >= self.max_pages
+
+    async def start(self):
+        # Scrapy 2.13+ calls start(); newer versions no longer call start_requests().
+        for request in self.start_requests():
+            yield request
 
     def start_requests(self):
         with (CONFIG / "publisher_seeds.csv").open(encoding="utf-8-sig") as fh:
