@@ -15,7 +15,8 @@
     "chart_note": "Steam's weekly top sellers by country. Record chart_scope = 'country' when country_code is honoured, otherwise 'global'.",
     "appdetails_url": "https://store.steampowered.com/api/appdetails",
     "verified": false,
-    "terms_allow_automation": null
+    "terms_allow_automation": true,
+    "terms_note": "PILOT ONLY: unlocked by Nick on 2026-12-06 for a test collection run. api.steampowered.com robots.txt disallows everything, so the chart call is refused and charts come from a tracker export (data/interim/tracker_charts/steam_<market>.csv); appdetails on store.steampowered.com/api/ is allowed by robots.txt. Pending Shawn's answer; see config/terms_review.md."
   },
 
   "playstation": {
