@@ -116,7 +116,7 @@ These questions work for a family conversation, a classroom or a youth group. Th
 
 ## Where can I learn more or comment?
 
-This explainer is part of an open research project. The data, the code we use to collect it, and the full report are available on [the project's GitHub page](https://github.com/ndroger1/loot-box-odds-audit). We'd like to hear from players and parents: what makes odds easy or hard to use, and what would help you decide? Comments are open on [the project's Issues page](https://github.com/ndroger1/loot-box-odds-audit/issues): choose "New issue" (you'll need a free GitHub account).
+This explainer is part of an open research project. You can search the results game by game on [the project website](https://ndroger1.github.io/loot-box-odds-audit/), and the data, the code we use to collect it, and the full report are on [the project's GitHub page](https://github.com/ndroger1/loot-box-odds-audit). We'd like to hear from players and parents: what makes odds easy or hard to use, and what would help you decide? Comments are open on [the project's Issues page](https://github.com/ndroger1/loot-box-odds-audit/issues): choose "New issue" (you'll need a free GitHub account).
 
 *This guide doesn't give legal or financial advice. If you or someone you know is struggling with gambling, free confidential help is available:*
 
