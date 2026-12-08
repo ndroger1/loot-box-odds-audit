@@ -55,9 +55,10 @@ function render() {
       cell(r.lootbox_present, true), cell(r.odds_disclosed, true), cell(r.odds_placement),
       cell(r.clicks_to_odds), cell(r.pdi ? String(Math.round(parseFloat(r.pdi))) : ""));
     const td = document.createElement("td");
-    if (r.odds_archive_url) {
+    const link = r.odds_archive_url || r.odds_url;
+    if (link && /^https?:\/\//.test(link)) {
       const a = document.createElement("a");
-      a.href = r.odds_archive_url; a.textContent = "view"; a.rel = "noopener";
+      a.href = link; a.textContent = r.odds_archive_url ? "archived" : "view"; a.rel = "noopener";
       td.append(a);
     } else td.textContent = "–";
     tr.append(td);
