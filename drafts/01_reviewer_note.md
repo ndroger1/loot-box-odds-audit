@@ -9,7 +9,7 @@ Thanks for reading this. The project audits how top-grossing video games show lo
 
 **Competencies.** My mastery area is **Empirical Social Research** (the manuscript, aimed at *Games: Research and Practice*). At proficiency level I'm demonstrating Data Ethics and Policy (the brief), Exploratory and Computational Data Analysis (scrapers, notebooks and the narrative), Theory Application and Critique (the mandated-disclosure framing in §1, §2 and §6), and Public Explanation (the explainer).
 
-**Still unfinished.** The results are a **pilot on the iPhone App Store only** (200 listings). The other stores are on hold pending a ruling on their terms of use. The publisher-website crawl, the 20% hand-coded validation and the disclosure index all come next. Bracketed notes mark facts I still need to confirm.
+**Still unfinished.** The results are a **pilot on the iPhone App Store only** (200 listings). The other stores are on hold pending a ruling on their terms of use. Publisher websites were crawled on 7 December 2026, 15 days after the listings (§5.5, §6.4). The 20% hand-coded validation comes next, so every code is provisional. Bracketed notes mark facts I still need to confirm.
 
 **Where I'd most like feedback:**
 
