@@ -2,7 +2,7 @@
 
 ## Repository
 
-All code, the codebook, the derived dataset and this draft's sources are in the project repository: **https://github.com/ndroger1/loot-box-odds-audit** (private while in draft; to be made public before submission). The README describes the project as it currently stands.
+All code, the codebook, the derived dataset and this draft's sources are in the project repository: **https://github.com/ndroger1/loot-box-odds-audit** (public). The README describes the project as it currently stands.
 
 | Folder | What it holds |
 |---|---|
