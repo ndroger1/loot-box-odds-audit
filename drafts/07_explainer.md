@@ -1,6 +1,6 @@
 # Appendix C. Public explainer: "What are the odds? A guide to loot boxes for players and parents"
 
-*Draft public explainer (target about 2,000 words) for parents and young players. It will be published on the project website, open for comments. Numbers marked ▲ come from the pilot and will be updated.*
+*A public explainer for parents and young players, published with the project and open for comments. Numbers marked ▲ come from a first, smaller check (a pilot) and are provisional: they haven't yet been checked by hand.*
 
 ---
 
@@ -47,7 +47,7 @@ It depends on where you live and what you play on. That's what our project studi
 
 ## What we're doing
 
-We are checking the best-selling games on five stores (the iPhone App Store, Steam, PlayStation, Xbox and Nintendo) in these four countries, all on the same day. For each game we ask:
+The full study will check the best-selling games on five stores (the iPhone App Store, Steam, PlayStation, Xbox and Nintendo) in these four countries, all on the same day. So far we have run a pilot on the iPhone App Store. For each game we ask:
 
 1. Does it sell loot boxes?
 2. Does it show the odds?
@@ -61,14 +61,22 @@ We use computer programs to collect public store pages and company websites, the
 
 ## What we've found so far ▲
 
-We started with the 50 top-earning games on the iPhone App Store in each country. Here's what their store pages (the page you see before you download) told players:
+We started with the 50 top-earning games on the iPhone App Store in each country: 200 games in all, counting each game once per country. First we looked at their store pages (the page you see before you download), on 22 November 2026. Here's what those pages told players:
 
 - **Not one store page showed the odds.** That was true in all four countries. To find odds, you have to look inside the game or on the company's website.
 - **Most top games have loot boxes, and Apple says so.** Apple now adds a "Loot Boxes" note to the store page. It appeared on more than half of the top games in the US (56%) and the UK (60%), and on even more in Belgium (68%), where paid loot boxes are supposed to be banned.
 - **The same game can say different things in different countries.** Some games wrote "contains loot boxes" in their UK and Belgian descriptions but not in their American one.
 - **In Korea, games used the law's own words.** Some Korean store pages said the game "contains probability-type items," the legal term for loot boxes. But they still didn't give the odds.
 
-These early results come from the iPhone App Store only, so they're a first look. Most games keep their odds on a separate web page or inside the game, which the full study will check.
+Next, on 7 December 2026, our program visited the game companies' own websites, following links from the home page the way a visitor would, and looked for pages that list odds. It reached the websites for 163 of the 200 games. Here's what it found:
+
+- **Odds were rare there too.** Of the 98 games with loot boxes that the program could classify, only **7** had a page showing odds: 2 of 12 in Korea, 1 of 30 in the UK, 1 of 26 in the US and 3 of 30 in Belgium.
+- **Korea did a little better, but not clearly.** Korea, the country with a law, had the highest share and the highest average score on our 0–10 disclosure scale. With numbers this small, though, the differences between countries could be down to chance.
+- **The odds took some finding.** The odds pages were one to four clicks from the company's home page (three, typically).
+- **Only one game linked chances to money.** Just one, in Korea, showed both what a pull costs and a pity guarantee.
+- **Language was a barrier in Belgium.** None of the three Belgian odds pages was in Dutch, French or German, Belgium's official languages.
+
+Two cautions. Some of the seven "odds pages" may turn out to be false alarms (one is on a chess app's website and is probably not about loot boxes at all), and we haven't yet checked them by hand. And our program can't see inside the games, which is where Apple says the odds must appear. So these results say that **outside the game, before you've downloaded it, the odds are hard to find in every country**, whatever the rules are. They don't tell us what you'll see on the purchase screen itself.
 
 ## Why "where" matters as much as "whether"
 
@@ -95,8 +103,26 @@ Both games "show the odds." Only one helps you decide. Experts call designs like
 - **Talk about chance.** Loot boxes are a good, concrete way to talk about probability. A 1% chance doesn't mean "you'll get it within 100 tries."
 - **Watch for pressure.** Limited-time banners, countdowns and "last chance" messages are designed to make players buy quickly. A pause is often the best response.
 
+## Questions to talk about
+
+These questions work for a family conversation, a classroom or a youth group. There are no right answers.
+
+1. Think of a game you play or have seen. Does it have anything you can pay for without knowing what you'll get? What is it called in the game?
+2. If a reward has a 1% chance per pull and each pull costs £1 (or $1), how much might you spend to get it? Why could it be much more, or much less?
+3. Would you rather see the odds on the buying screen or on a website? Why do you think so many games put them on a website?
+4. South Korea made a law, the UK asked companies to agree their own rules, and Belgium tried a ban. In our pilot, none of these clearly put the odds where players would see them. Why might that be?
+5. Is a pity guarantee good for players? Who does it help more, the player or the company?
+6. Should the rules be different for players under 18? What would you change?
+
 ## Where can I learn more or comment?
 
-This explainer is part of an open research project. The data, the code we use to collect it, and the full report are available at **[project website link]**. We'd like to hear from players and parents: what makes odds easy or hard to use, and what would help you decide? Comments are open at **[comment link]**.
+This explainer is part of an open research project. The data, the code we use to collect it, and the full report are available on [the project's GitHub page](https://github.com/ndroger1/loot-box-odds-audit). We'd like to hear from players and parents: what makes odds easy or hard to use, and what would help you decide? Comments are open on [the project's Issues page](https://github.com/ndroger1/loot-box-odds-audit/issues): choose "New issue" (you'll need a free GitHub account).
 
-*This guide doesn't give legal or financial advice. If you or someone you know is struggling with gambling, free confidential help is available. **[Add national helplines for the US, UK, Korea and Belgium, verified before publication.]***
+*This guide doesn't give legal or financial advice. If you or someone you know is struggling with gambling, free confidential help is available:*
+
+- *United States: National Problem Gambling Helpline, call or text 1-800-MY-RESET (1-800-697-3738), or chat at ncpgambling.org.*
+- *United Kingdom: National Gambling Helpline (GamCare), 0808 8020 133, free, 24 hours a day.*
+- *South Korea: 한국도박문제예방치유원 helpline, 1336 (free, every day of the year).*
+- *Belgium: SOS Jeux / SOS Gokken, 0800 35 777 (listed by the Belgian Gaming Commission). In Flanders, De Druglijn: 1850.*
+
+*Helplines checked on official websites on 8 December 2026.*

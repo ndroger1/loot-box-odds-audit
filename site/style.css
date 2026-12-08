@@ -51,3 +51,11 @@ th[aria-sort="descending"]::after { content: " ▼"; }
 .v-no { color: var(--no); font-weight: 600; }
 .v-unknown, .v-not_applicable { color: var(--muted); }
 footer { color: var(--muted); font-size: .85rem; padding-bottom: 2rem; }
+
+/* Explainer page (built from drafts/07_explainer.md) */
+.prose { max-width: 46rem; }
+.prose h2 { margin-top: 2.25rem; }
+.prose table { border-collapse: collapse; margin: 1rem 0; }
+.prose th, .prose td { border: 1px solid var(--border); padding: .4rem .75rem; text-align: left; }
+.prose th { background: var(--surface); }
+.prose li { margin-bottom: .35rem; }
