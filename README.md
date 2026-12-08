@@ -4,22 +4,25 @@ An empirical audit of how top-grossing video games show loot box odds to players
 
 SDS 570 capstone, Arizona State University.
 
-> **Status (22 November 2026): full draft for peer review, with pilot results.** The collection, coding and analysis pipeline is built and tested. Only the **iPhone App Store** has been collected so far, as a pilot. The other stores are on hold pending a ruling on their terms of use (`config/terms_review.md`). The publisher-website crawl, hand-coded validation and the Public Disclosure Index come next.
+> **Status (8 December 2026): final capstone submission, with pilot results.** The collection, coding and analysis pipeline is built and tested. Only the **iPhone App Store** has been collected, as a pilot: charts and listings on 22 November 2026, publisher websites on 7 December 2026 (see `logs/RUN_NOTES.md` on the 15-day gap). The other stores are on hold pending a ruling on their terms of use (`config/terms_review.md`). The 40-unit hand-coded validation sample is drawn (`codebook/validation_sample.csv`) but not yet coded, so all codes are provisional.
 >
 > - **Full draft** (manuscript, policy brief, lay narrative, explainer): [`drafts/Nick_Rogers_Capstone_Full_Draft.docx`](drafts/Nick_Rogers_Capstone_Full_Draft.docx), built from the Markdown files in `drafts/`
 > - **Pilot analysis:** `notebooks/06_pilot_app_store.ipynb`, `analysis/pilot.py`, `data/processed/pilot_*`
 
-## Pilot findings (App Store listings only, provisional)
+## Pilot findings (iPhone App Store, provisional)
 
-Top 50 grossing iPhone games in each market, collected 22 November 2026 (200 title–market units). Automated codes, not yet validated.
+Top 50 grossing iPhone games in each market (200 title–market units). Listings collected 22 November 2026; publisher sites crawled 7 December 2026. Automated codes, not yet validated.
 
 ![App Store pilot: store-listing signals by market](figures/pilot_fig1_store_signals_by_market.png)
 
-- **No listing in any market showed loot box odds.** Odds, where they exist, are in the game or on publisher sites, which come next.
+- **No listing in any market showed loot box odds.**
+- **Publisher websites rarely showed odds.** A crawl of publishers' sites (7 December 2026) found candidate odds pages for 7 of 98 loot-box units with a known code (Korea 2 of 12, UK 1 of 30, US 1 of 26, Belgium 3 of 30), one to four clicks from the start page. The difference between regimes was not significant (p = .43), and the seven are candidates until hand-checked. Mean Public Disclosure Index scores (0–10) were 0.83 in Korea, 0.30 in Belgium, 0.08 in the US and 0.07 in the UK (p = .095).
 - **Apple's "Loot Boxes" advisory** appeared on 60% of top games in the UK, 56% in the US and 68% in Belgium, where paid loot boxes are formally banned. It is identical for the same game across markets, and Korean listings don't show it.
 - **Publishers' own descriptions** declared loot boxes more often in the UK (32%) and Belgium (40%) than in the US (18%). Four games declared them in the UK and Belgium but not in the US.
 - **Korean listings** used the statute's "contains probability-type items" notice (5 of 50), without giving rates.
 - **All 50 Belgian listings were in English.** This may be an artefact of querying without a language parameter; the next run will check.
+
+![Publisher-site odds disclosure by regime](figures/fig1_disclosure_by_platform_regime.png)
 
 ## Research questions
 

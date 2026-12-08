@@ -1,10 +1,10 @@
 ## 5 Results (pilot: iPhone App Store)
 
-> **Scope of these results.** Everything in this section comes from the pilot snapshot: App Store listings only, top 50 grossing games per market, collected on 22 November 2026. Publisher sites, where most odds tables are expected to sit, have not been crawled yet, so the study's main disclosure codes (`odds_disclosed`, clicks to odds, the PDI) cannot yet be computed. The pilot reports what the **store listing itself** shows. Automated codes have not yet been checked against hand coding, so all figures are provisional.
+> **Scope of these results.** Everything in this section comes from the pilot: the iPhone App Store only, top 50 grossing games per market. Charts and store listings were collected on 22 November 2026 (§5.1–5.4). Publishers' websites were crawled on 7 December 2026 (§5.5), 15 days later; §6.4 explains why and what that means. Automated codes have not yet been checked against hand coding, so all figures are provisional.
 
 ### 5.1 Collection
 
-Charts were collected for all four markets (50 games each; 200 title–market units), and all 200 store listings were retrieved through the Lookup API, with no failed requests. Charts differed by market: 16 games charted in all four markets and 29 in the UK, US and Belgium. Running the full coding pipeline on the pilot data coded 108 units as having loot boxes (KR 7, GB 33, US 30, BE 38) and 92 as *unknown*. Every unit's `odds_disclosed` code is *unknown*, because the rules require the publisher site before a game can be coded as not disclosing, and no PDI could be computed. This is the conservative behaviour the rules were designed for, and it confirms that the store listing alone cannot answer RQ1.
+Charts were collected for all four markets (50 games each; 200 title–market units), and all 200 store listings were retrieved through the Lookup API, with no failed requests. Charts differed by market: 16 games charted in all four markets and 29 in the UK, US and Belgium. Running the coding pipeline on the store listings alone coded 108 units as having loot boxes (KR 7, GB 33, US 30, BE 38) and 92 as *unknown*. Every unit's `odds_disclosed` code is *unknown*, because the rules require the publisher site before a game can be coded as not disclosing, and no PDI could be computed. This is the conservative behaviour the rules were designed for, and it confirms that the store listing alone cannot answer RQ1; §5.5 adds the publisher sites.
 
 The analysis below therefore uses four store-level signals (`analysis/pilot.py`), with Apple's content advisories kept apart from the publisher's own description text, because Apple assigns the first and the publisher writes the second.
 
@@ -34,7 +34,7 @@ Publishers' own descriptions declared loot boxes far less often than Apple's adv
 
 **All 50 Belgian listings were in English.** None was in Dutch, French or German, while every Korean listing was in Korean. If the same holds for a Belgian player's device, a Dutch- or French-speaking player would read about a game's loot boxes in a language that is not one of their country's official languages. This is a candidate for the *interface interference* (language barrier) type in the coding frame. It has an important caveat, however. The Lookup API was queried with a country code only, so it returned the storefront's default language. A player whose device is set to Dutch or French may see a localised listing. The full snapshot will request each Belgian language explicitly before any conclusion is drawn.
 
-The PDI, clicks to odds and price linkage cannot be measured from listings alone, and will be reported from the full snapshot.
+The PDI, clicks to odds and price linkage cannot be measured from listings alone; §5.5 reports them from the publisher crawl.
 
 ### 5.4 RQ3: The same game across markets
 
@@ -42,13 +42,33 @@ The PDI, clicks to odds and price linkage cannot be measured from listings alone
 
 **Publishers' own declarations differed by market.** Among the same 29 games, four declared loot boxes in their UK and Belgian descriptions but not in their US description (*Gossip Harbor*, *Whiteout Survival*, *Last War: Survival* and *Kingshot*); no game showed the reverse pattern (Cochran's Q = 8.0, p = .018; exact McNemar UK vs US, 4 discordant pairs, p = .125). Across the 16 games that charted in all four markets, five declared loot boxes in at least one market but not in all of them (Q = 13.1, p = .004). The UK–Belgium match is consistent with publishers writing one English description for UK and European storefronts that includes a declaration (in line with Ukie's principles and European labelling practice), and a separate US description without one. With four discordant titles, this is a pattern to test in the full snapshot, not yet a finding.
 
+### 5.5 Publisher websites (crawled 7 December 2026)
+
+The crawler reached publisher sites for 163 of the 200 units (KR 42, GB 41, US 41, BE 39). The other 37 were not crawled: 33 had no publisher site in the reviewed seed list, and 4 were not reached. With publisher evidence added, the pipeline coded 122 units as having loot boxes (KR 12, GB 36, US 33, BE 41). Of these, 98 received a known disclosure code; the other 24 stayed *unknown* and, following the rules, are left out of the tests below.
+
+**RQ1: odds were rare in every regime.** Candidate odds pages were found for 7 of the 98 loot-box units with a known code (7%): 2 of 12 in Korea (17%), 1 of 30 in the UK (3%), 1 of 26 in the US (4%) and 3 of 30 in Belgium (10%) (Figure 2). The difference between regimes was not statistically significant (Monte Carlo exact p = .43), and no pairwise difference survived Holm correction. These seven are candidates, not confirmed disclosures. Four of them (*Pokémon GO* in Korea and *Toon Blast* in the UK, the US and Belgium) matched only a single rate, which could be a stray percentage rather than an odds table, and one (*Chess.com* in Belgium) is probably a false positive. The hand-coded validation (§4.5) will settle them.
+
+![Figure 2. Share of loot-box units whose publisher site disclosed numeric odds, by regime (iPhone App Store pilot; n = 98 units with a known code, 24 unknown excluded).](../figures/fig1_disclosure_by_platform_regime.png)
+
+**RQ2: findability and presentation.** All seven candidate odds pages were on publisher websites; none was on a store listing (§5.2). They were one to four clicks from the crawler's start page (median 3; Figure 3). With seven units, clicks could not be compared meaningfully between regimes (Kruskal–Wallis p = .64). Only one unit, *Pokémon GO* in Korea, tied odds to a price and disclosed a pity or guarantee rule. Odds were in a language of the market for four of the seven. All three Belgian odds pages were in none of Belgium's official languages, the same language-barrier candidate seen in the Belgian listings (§5.3).
+
+![Figure 3. Clicks from the publisher start page to the odds page, for the seven units with candidate odds (shortest path found by a breadth-first crawl).](../figures/fig3_clicks_to_odds_by_regime.png)
+
+**Public Disclosure Index.** The PDI could be computed for 98 units. It was 0 for 90 of them; the mean was 0.23 out of 10 and the highest score was 5 (Figure 4). Mean scores were highest in Korea (0.83, n = 12) and Belgium (0.30, n = 30) and lowest in the UK (0.07, n = 30) and the US (0.08, n = 26). The difference was not statistically significant (Kruskal–Wallis H = 6.37, p = .095, ε² = .04).
+
+![Figure 4. Public Disclosure Index (0–10) by regime for title–market units with loot boxes (n = 98).](../figures/fig2_pdi_by_regime.png)
+
+**RQ3: too few shared titles to test.** Only one title, listed as 테이스티 트레블: 합성 게임, had loot boxes and a known disclosure code in all four markets, and its publisher site disclosed odds in none of them (Figure 5). Same-title comparison of publisher-side disclosure has to wait for a larger sample; the store-listing comparison in §5.4 remains the pilot's evidence for RQ3.
+
+![Figure 5. The one title with loot boxes and a known disclosure code in all four markets.](../figures/fig4_same_title_across_markets.png)
+
 ## 6 Discussion
 
 ### 6.1 What the pilot suggests about mandated disclosure
 
 Ben-Shahar and Schneider [2011; 2014] argue that disclosure mandates tend to produce more disclosure without producing better-informed decisions. The pilot offers an early, narrow illustration. Across four regulatory regimes, the App Store listing (the page where a player decides to download a game) carried **notices that loot boxes exist** in many cases, but **no odds** in any case. Apple's platform-wide advisory, Korea's statutory "contains probability-type items" notices and the self-declarations found in UK and Belgian descriptions all tell a player that chance-based purchases exist. None of them tells the player what the chances are, what a draw costs or whether a guarantee applies. At the listing stage, disclosure takes the form of disclosure *about* disclosure.
 
-That may be appropriate: odds belong with the purchase, and Apple's own rule places them there. Whether odds are then findable and usable at the point of purchase, and on publishers' websites, is the question the full snapshot answers. The pilot shows why presentation measures matter. Coding only "is there a loot box notice?" would make all four regimes look similar, and would miss whether the notice is backed by usable information.
+That may be appropriate: odds belong with the purchase, and Apple's own rule places them there. But the publisher crawl rarely found odds on publishers' websites either: candidate odds pages turned up for 7 of 98 loot-box units with a known code, and the share did not differ significantly by regime. On the evidence so far, Korea's mandate put the statute's notice on the listing and produced slightly more odds pages and a higher PDI, but no regime reliably put usable odds within reach of a player outside the game. Odds shown inside games, where Apple's rule requires them, were outside this audit's scope (no games were installed), so the pilot cannot say whether disclosure works at the point of purchase itself. The pilot shows why presentation measures matter. Coding only "is there a loot box notice?" would make all four regimes look similar, and would miss whether the notice is backed by usable information.
 
 ### 6.2 Regulation and the publisher's own words
 
@@ -60,8 +80,10 @@ For platforms, a single advisory applied worldwide is a low-cost way to flag loo
 
 ### 6.4 Limitations
 
-- **One platform, one snapshot, no publisher sites.** The pilot covers only App Store listings. It cannot speak to Steam or the console stores, to odds shown inside games, or to publisher websites. The main disclosure codes and the PDI are not yet available.
-- **No validation yet.** The automated codes have not been compared with hand coding. The dictionary's broad terms may produce false positives (an odds term in a game about "luck"), and phrasings outside the dictionary would be missed.
+- **One platform, two collection dates.** The pilot covers only the App Store. It cannot speak to Steam or the console stores, or to odds shown inside games. Charts and listings were collected on 22 November 2026 and publisher sites on 7 December, because the first crawl silently fetched no pages after a change in the crawling library and had to be re-run. Publisher-side codes therefore describe sites as they stood 15 days after the charts, which breaks the single-snapshot design; the full study will collect everything on one date.
+- **Small numbers on publisher sites.** Seven units with candidate odds, 37 units not crawled and one title shared across all four markets give the regime comparisons little power. Non-significant results here are not evidence of no difference.
+- **Odds pages not archived publicly.** The design saves odds pages to the Wayback Machine. The pilot kept private local captures instead; the full study should restore public archiving so others can check every code.
+- **No validation yet.** The automated codes have not been compared with hand coding. The 40-unit validation sample has been drawn (`codebook/validation_sample.csv`) but not yet coded. The dictionary's broad terms may produce false positives (an odds term in a game about "luck"), and phrasings outside the dictionary would be missed.
 - **Language of listings.** Belgian listings were retrieved in the storefront's default language. A player's device language may change what they see.
 - **Text only.** Notices or odds that appear only in screenshots or videos are not captured.
 - **Association, not causation.** Markets differ in many ways besides regulation, and multinational games dominate every chart.
@@ -69,6 +91,6 @@ For platforms, a single advisory applied worldwide is a low-cost way to flag loo
 
 ## 7 Conclusion
 
-This draft sets out a four-regime, five-platform audit of loot box odds disclosure and reports a pilot on the iPhone App Store. In the pilot, no listing in any market showed odds. Apple's platform-wide "Loot Boxes" advisory flagged most top-grossing games in the UK, the US and Belgium, and flagged them identically across those markets. Publishers' own descriptions declared loot boxes more often in the UK and Belgium than in the US, and Korean listings used the statute's "probability-type item" notice. The full snapshot, which adds publisher sites, Steam, consoles and a validation sample, will test whether these early patterns hold, and whether stronger rules bring odds closer to the moment a player decides to pay.
+This draft sets out a four-regime, five-platform audit of loot box odds disclosure and reports a pilot on the iPhone App Store, including a crawl of publishers' websites. In the pilot, no listing in any market showed odds. Apple's platform-wide "Loot Boxes" advisory flagged most top-grossing games in the UK, the US and Belgium, and flagged them identically across those markets. Publishers' own descriptions declared loot boxes more often in the UK and Belgium than in the US, and Korean listings used the statute's "probability-type item" notice. On publishers' websites, candidate odds were found for only 7 of 98 loot-box units with a known code, one to four clicks from the start page, with no significant difference between regimes. Across all four regimes, players were told that loot boxes exist far more often than they were told the odds. A validated, single-date snapshot that adds Steam and the console stores will test whether these patterns hold, and whether stronger rules bring odds closer to the moment a player decides to pay.
 
 **[Acknowledgements, data availability statement and author contribution statement to be added.]**

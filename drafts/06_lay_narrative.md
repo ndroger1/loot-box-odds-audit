@@ -37,12 +37,12 @@ All 50 Belgian store pages came back in English, none in Dutch or French. That c
 
 ## What this means so far
 
-At the point of download, every country's rules produced notices that loot boxes *exist*, not information about the *odds*. That fits a well-known argument that disclosure rules often generate more paperwork without better-informed choices. But the store page is only the first stop. The real test is whether the odds are easy to find once you're inside the game or on the company's website.
+At the point of download, every country's rules produced notices that loot boxes *exist*, not information about the *odds*. That fits a well-known argument that disclosure rules often generate more paperwork without better-informed choices. But the store page is only the first stop, so I also crawled the game companies' websites. Odds turned up for only 7 of the 98 games with loot boxes that the programs could code, one to four clicks from the company's start page, and none of the four countries did clearly better than the others. Korea, the country with a law, did best on paper, but the numbers are too small to be sure. What the programs could not check is the inside of the games themselves, where Apple says the odds must appear.
 
 ## Next steps
 
 1. **Get rulings on store terms**, then collect Steam and the consoles, or switch them to chart-service data.
-2. **Review the list of company websites by hand** and run the website crawler, one country at a time. It measures how many clicks the odds take to reach.
+2. **Re-run the website crawler on the same day as the charts.** The pilot crawl ran 15 days late because a library update quietly stopped the first crawl. Add the 33 games with no company website on the list.
 3. **Ask Apple for each Belgian language**, so the language finding is fair.
 4. **Approve or reject the Apple-label rule change**, and log it.
 5. **Hand-code a random 20% of games** and report how often the programs agree with me.
