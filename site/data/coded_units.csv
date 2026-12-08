@@ -1,0 +1,201 @@
+snapshot_date,market,platform,rank,title,lootbox_present,store_label_random_items,odds_disclosed,disclosure_completeness,odds_placement,clicks_to_odds,odds_price_linked,odds_in_market_language,pity_disclosed,pdi,odds_url,odds_archive_url,rules_version
+2026-11-22,KR,ios,1,운빨존많겜,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,KR,ios,2,로블록스(Roblox),no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,3,가십하버: 합성 & 스토리 게임,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,4,메이플 키우기,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,5,로얄 매치 (Royal Match),no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,6,컴투스프로야구V26,yes,no,no,terms_only,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,KR,ios,7,리니지M,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,8,Pokémon GO,yes,no,yes,numeric,publisher_site,2.0,yes,yes,yes,5.0,https://pokemongo.com/ko/news/clone-special-raid-day-2026,,0.2-draft
+2026-11-22,KR,ios,9,탕탕에이스,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,10,WOS: 화이트아웃 서바이벌,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,11,FC 모바일,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,12,테이스티 트레블: 합성 게임,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,KR,ios,13,Gardenscapes,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,14,배틀그라운드,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,15,협타디: 협동 타워 디펜스,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,KR,ios,16,도깨비의세계,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,KR,ios,17,미르의 전설2: 레볼루션,unknown,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,KR,ios,18,드래곤빌리지3 X 리센느,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,19,씨사이드 익스케이프: 합성 & 스토리 게임,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,20,탑 로드,unknown,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,KR,ios,21,승리의 여신: 니케,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,22,소드 x 스태프: 화산귀환 콜라보,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,23,리그 오브 레전드: 와일드 리프트,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,24,킹샷:Kingshot,unknown,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,KR,ios,25,Homescapes,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,26,제우스: 오만의 신,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,27,할리우드 머지,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,28,삼국지: 천하결전,unknown,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,KR,ios,29,아쿠아랜드: 크레이지 서바이벌,unknown,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,KR,ios,30,브롤스타즈,yes,yes,no,none,none,,not_applicable,not_applicable,not_applicable,1.0,,,0.2-draft
+2026-11-22,KR,ios,31,FC 온라인 M,unknown,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,KR,ios,32,쿠키런 키우기 - 쿠키런: 크럼블,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,33,eFootball™,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,KR,ios,34,꿈의 마을 (Township),no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,35,두근두근타운,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,36,핫레스토랑: 머지&쿠킹,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,37,냥코 대전쟁,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,KR,ios,38,로얄 킹덤 (Royal Kingdom),no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,39,라스트 워: 서바이벌,unknown,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,KR,ios,40,머지 쿠킹 테마 레스토랑（Merge Cooking）,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,41,푸드스타（Foodstars）: 합쳐서 요리하기,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,42,붕괴: 스타레일,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,KR,ios,43,캔디크러쉬사가,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,44,한게임 섯다&맞고,yes,no,no,terms_only,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,KR,ios,45,드래곤 나이트 키우기,unknown,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,KR,ios,46,한게임 포커,yes,no,yes,numeric,publisher_site,4.0,no,yes,no,4.0,https://eventzone.hangame.com/poker/events/weekly-gold,,0.2-draft
+2026-11-22,KR,ios,47,카트라이더 러쉬플러스,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,48,미스터리 타운: 합성 게임 (Mystery Town),no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,49,Disney Solitaire 디즈니 솔리테어,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,KR,ios,50,Travel Town - 결합 어드벤처,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,GB,ios,1,Roblox,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,2,Coin Master,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,3,Candy Crush Saga,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,GB,ios,4,Royal Match,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,GB,ios,5,MONOPOLY GO!,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,6,Gossip Harbor®: Merge & Story,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,7,Royal Kingdom,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,GB,ios,8,Pokémon GO,yes,no,no,terms_only,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,9,Township,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,10,Disney Solitaire,yes,no,no,terms_only,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,11,Tasty Travels: Merge Game,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,12,Travel Town - Merge Adventure,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,13,Gardenscapes,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,14,Kingshot,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,GB,ios,15,DRAGON BALL LEGENDS,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,16,Dice Dreams™,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,17,Last War:Survival,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,GB,ios,18,Homescapes: Cafe Makeover,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,19,Toon Blast,yes,no,yes,numeric,publisher_site,3.0,no,yes,no,2.0,https://peak.com/how-we-work/marketing-2,,0.2-draft
+2026-11-22,GB,ios,20,Total Battle: Strategy Games,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,GB,ios,21,Chess.com - Play and Learn,unknown,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,GB,ios,22,Coin Master - Board Adventure,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,23,Block Out! - Color Sort Puzzle,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,GB,ios,24,Whiteout Survival,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,25,Mystery Town: Merge Games,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,GB,ios,26,Clash of Clans,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,27,Hotel Legacy: Merge Game,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,28,EA SPORTS FC™ 27 Companion,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,29,Colony Flow!,unknown,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,GB,ios,30,Jelly Busters: Puzzle Game,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,31,Fishdom,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,32,PUBG MOBILE,yes,yes,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,GB,ios,33,Match Factory!,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,GB,ios,34,Bus Traffic Fever!,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,GB,ios,35,Pixel Flow!,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,GB,ios,36,NYT Games: Wordle & Crossword,unknown,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,GB,ios,37,Yarn Loop: Knit Puzzle,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,GB,ios,38,Flambé®: Merge and Cook,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,39,Last Z: Survival Shooter,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,GB,ios,40,Screwdom,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,GB,ios,41,Sand Blocks: Drop Puzzle,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,GB,ios,42,Hollywood Merge,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,43,Bingo Voyage: Live Bingo Games,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,GB,ios,44,Seaside Escape®: Merge & Story,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,45,Candy Crush Soda Saga,yes,no,no,terms_only,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,46,Color Block Jam,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,47,Lordrush,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,48,Domino Dreams™,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,49,Magic Sort!,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,GB,ios,50,Evony,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,1,MONOPOLY GO!,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,2,Roblox,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,3,Royal Match,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,US,ios,4,Gossip Harbor®: Merge & Story,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,5,Candy Crush Saga,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,US,ios,6,Royal Kingdom,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,US,ios,7,Pokémon GO,yes,no,no,terms_only,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,8,DRAGON BALL LEGENDS,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,9,Gardenscapes,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,10,Toon Blast,yes,no,yes,numeric,publisher_site,3.0,no,yes,no,2.0,https://peak.com/how-we-work/marketing-2,,0.2-draft
+2026-11-22,US,ios,11,Township,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,12,Kingshot,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,US,ios,13,Free Fire x NARUTO SHIPPUDEN,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,US,ios,14,Total Battle: War Strategy,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,US,ios,15,Whiteout Survival,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,16,Match Factory!,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,US,ios,17,Homescapes: Cafe Makeover,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,18,Colony Flow!,unknown,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,US,ios,19,Call of Duty®: Mobile,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,US,ios,20,Tasty Travels: Merge Game,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,21,Last Z: Survival Shooter,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,US,ios,22,Coin Master,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,23,Pixel Flow!,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,US,ios,24,Bus Traffic Fever!,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,US,ios,25,Magic Sort!,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,26,Fishdom,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,27,Last War:Survival,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,US,ios,28,Block Out! - Color Sort Puzzle,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,US,ios,29,Lightning Link Casino Slots,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,30,PUBG MOBILE,yes,yes,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,US,ios,31,Screwdom,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,US,ios,32,Jackpot Party - Casino Slots,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,33,Evony,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,34,EA SPORTS FC Soccer Mobile 27,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,35,Jelly Busters: Puzzle Game,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,36,Disney Solitaire,yes,no,no,terms_only,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,37,Yarn Loop: Knit Puzzle,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,US,ios,38,NYT Games: Wordle & Crossword,unknown,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,US,ios,39,Merge Cooking®,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,US,ios,40,Clash of Clans,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,41,Cashman Casino Slots Games,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,42,Solitaire Associations Journey,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,US,ios,43,Candy Crush Soda Saga,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,44,All in Hole: Black Hole Games,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,US,ios,45,Color Block Jam,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,US,ios,46,Dice Dreams™,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,47,Sand Blocks: Drop Puzzle,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,US,ios,48,Travel Town - Merge Adventure,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,49,Lordrush,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,US,ios,50,Mystery Town: Merge Games,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,BE,ios,1,Last War:Survival,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,BE,ios,2,MONOPOLY GO!,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,3,Gossip Harbor®: Merge & Story,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,4,Candy Crush Saga,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,BE,ios,5,Roblox,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,6,Royal Match,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,BE,ios,7,Pokémon GO,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,BE,ios,8,Gardenscapes,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,9,Royal Kingdom,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,BE,ios,10,Disney Solitaire,yes,no,no,terms_only,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,11,PUBG MOBILE,yes,yes,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,BE,ios,12,Township,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,13,Coin Master,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,14,Dice Dreams™,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,15,Total Battle: Strategy Games,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,BE,ios,16,Homescapes: Cafe Makeover,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,17,Tasty Travels: Merge Game,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,18,Clash of Clans,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,19,Kingshot,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,BE,ios,20,EA SPORTS FC™ 27 Companion,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,21,Mystery Town: Merge Games,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,BE,ios,22,Fishdom,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,23,Brawl Stars,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,24,Toon Blast,yes,no,yes,numeric,publisher_site,3.0,no,no,no,1.0,https://peak.com/how-we-work/marketing-2,,0.2-draft
+2026-11-22,BE,ios,25,Whiteout Survival,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,26,Travel Town - Merge Adventure,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,27,Dark War:Survival,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,BE,ios,28,Chess.com - Play and Learn,yes,no,yes,numeric,publisher_site,2.0,no,no,no,3.0,https://www.chess.com/article/view/gukesh-sindarov-by-the-numbers,,0.2-draft
+2026-11-22,BE,ios,29,Hay Day,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,30,Clash Royale,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,31,Last Z: Survival Shooter,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,BE,ios,32,Animals & Coins Adventure Game,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,33,Rise of Kingdoms,yes,no,yes,numeric,publisher_site,1.0,no,no,no,5.0,https://rok.lilith.com/probability/,,0.2-draft
+2026-11-22,BE,ios,34,Domino Dreams™,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,35,Bingo Voyage: Live Bingo Games,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,BE,ios,36,Top Tycoon: Coin Theme Empire,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,37,Flambé®: Merge and Cook,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,38,Puzzles & Chaos: Frozen Castle,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,BE,ios,39,Hotel Legacy: Merge Game,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,40,Hollywood Merge,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,41,Candy Crush Soda Saga,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,42,OneState RP: Role Play Online,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,43,Fortnite,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,BE,ios,44,Bus Traffic Fever!,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,BE,ios,45,Top Lords,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,BE,ios,46,Seaside Escape®: Merge & Story,yes,no,no,none,none,,not_applicable,not_applicable,not_applicable,0.0,,,0.2-draft
+2026-11-22,BE,ios,47,Sunday City: Life Simulator,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,BE,ios,48,Block Out! - Color Sort Puzzle,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft
+2026-11-22,BE,ios,49,Free Fire x NARUTO SHIPPUDEN,yes,no,unknown,unknown,unknown,,unknown,unknown,unknown,,,,0.2-draft
+2026-11-22,BE,ios,50,Match Factory!,no,no,not_applicable,not_applicable,not_applicable,,not_applicable,not_applicable,not_applicable,,,,0.2-draft

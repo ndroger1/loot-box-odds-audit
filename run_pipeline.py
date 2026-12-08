@@ -31,7 +31,7 @@ def site_export() -> None:
     public = ["snapshot_date", "market", "platform", "rank", "title", "lootbox_present",
               "store_label_random_items", "odds_disclosed", "disclosure_completeness", "odds_placement",
               "clicks_to_odds", "odds_price_linked", "odds_in_market_language", "pity_disclosed",
-              "pdi", "odds_archive_url", "rules_version"]
+              "pdi", "odds_url", "odds_archive_url", "rules_version"]
     out = ROOT / "site" / "data" / "coded_units.csv"
     out.parent.mkdir(parents=True, exist_ok=True)
     df[[c for c in public if c in df.columns]].to_csv(out, index=False, encoding="utf-8")

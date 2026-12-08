@@ -7,6 +7,7 @@ SDS 570 capstone, Arizona State University.
 > **Status (8 December 2026): final capstone submission, with pilot results.** The collection, coding and analysis pipeline is built and tested. Only the **iPhone App Store** has been collected, as a pilot: charts and listings on 22 November 2026, publisher websites on 7 December 2026 (see `logs/RUN_NOTES.md` on the 15-day gap). The other stores are on hold pending a ruling on their terms of use (`config/terms_review.md`). The 40-unit hand-coded validation sample is drawn (`codebook/validation_sample.csv`) but not yet coded, so all codes are provisional.
 >
 > - **Full draft** (manuscript, policy brief, lay narrative, explainer): [`drafts/Nick_Rogers_Capstone_Full_Draft.docx`](drafts/Nick_Rogers_Capstone_Full_Draft.docx), built from the Markdown files in `drafts/`
+> - **Website** (searchable results table and the explainer for parents and players): https://ndroger1.github.io/loot-box-odds-audit/
 > - **Pilot analysis:** `notebooks/06_pilot_app_store.ipynb`, `analysis/pilot.py`, `data/processed/pilot_*`
 
 ## Pilot findings (iPhone App Store, provisional)
