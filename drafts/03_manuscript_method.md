@@ -18,7 +18,7 @@ In each of the four markets (KR, GB, US, BE) the sample is drawn from the best-s
 
 The full design gives up to 700 units (175 per market). Where a store's chart cannot be collected automatically, the chart is taken from a chart tracker instead; where a scraper fails outright, that store is cut to its top 10 from a tracker, so that collection problems shrink a cell instead of delaying the study. Every unit records how its chart was obtained.
 
-**Pilot snapshot.** For the pilot, only the App Store was collected. The store-terms review (§4.8) left the other four storefronts locked pending a ruling on their terms, and no chart-tracker exports had been obtained. The pilot sample is therefore the top 50 grossing games on the iPhone App Store in each market on 22 November 2026: 200 units.
+**Pilot snapshot.** For the pilot, only the App Store was collected. The store-terms review (§4.8) left the other four storefronts locked pending a ruling on their terms, and no chart-tracker exports had been obtained. The pilot sample is therefore the top 50 grossing games on the iPhone App Store in each market on November 22, 2026: 200 units.
 
 ### 4.3 Data collection
 

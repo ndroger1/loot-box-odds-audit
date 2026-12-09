@@ -1,6 +1,6 @@
 ## 5 Results (pilot: iPhone App Store)
 
-> **Scope of these results.** Everything in this section comes from the pilot: the iPhone App Store only, top 50 grossing games per market. Charts and store listings were collected on 22 November 2026 (§5.1–5.4). Publishers' websites were crawled on 7 December 2026 (§5.5), 15 days later; §6.4 explains why and what that means. Automated codes have not yet been checked against hand coding, so all figures are provisional.
+> **Scope of these results.** Everything in this section comes from the pilot: the iPhone App Store only, top 50 grossing games per market. Charts and store listings were collected on November 22, 2026 (§5.1–5.4). Publishers' websites were crawled on December 7, 2026 (§5.5), 15 days later; §6.4 explains why and what that means. Automated codes have not yet been checked against hand coding, so all figures are provisional.
 
 ### 5.1 Collection
 
@@ -8,7 +8,7 @@ Charts were collected for all four markets (50 games each; 200 title–market un
 
 The analysis below therefore uses four store-level signals (`analysis/pilot.py`), with Apple's content advisories kept apart from the publisher's own description text, because Apple assigns the first and the publisher writes the second.
 
-![Figure 1. Share of the top 50 grossing iPhone games in each market whose App Store listing shows each signal (pilot snapshot, 22 November 2026; n = 200 title–market units). Apple's content advisories are not shown on Korean listings (n/a).](../figures/pilot_fig1_store_signals_by_market.png)
+![Figure 1. Share of the top 50 grossing iPhone games in each market whose App Store listing shows each signal (pilot snapshot, November 22, 2026; n = 200 title–market units). Apple's content advisories are not shown on Korean listings (n/a).](../figures/pilot_fig1_store_signals_by_market.png)
 
 | Signal (App Store listing) | KR | GB | US | BE | Test across markets |
 |---|---|---|---|---|---|
@@ -42,7 +42,7 @@ The PDI, clicks to odds and price linkage cannot be measured from listings alone
 
 **Publishers' own declarations differed by market.** Among the same 29 games, four declared loot boxes in their UK and Belgian descriptions but not in their US description (*Gossip Harbor*, *Whiteout Survival*, *Last War: Survival* and *Kingshot*); no game showed the reverse pattern (Cochran's Q = 8.0, p = .018; exact McNemar UK vs US, 4 discordant pairs, p = .125). Across the 16 games that charted in all four markets, five declared loot boxes in at least one market but not in all of them (Q = 13.1, p = .004). The UK–Belgium match is consistent with publishers writing one English description for UK and European storefronts that includes a declaration (in line with Ukie's principles and European labeling practice), and a separate US description without one. With four discordant titles, this is a pattern to test in the full snapshot, not yet a finding.
 
-### 5.5 Publisher websites (crawled 7 December 2026)
+### 5.5 Publisher websites (crawled December 7, 2026)
 
 The crawler reached publisher sites for 163 of the 200 units (KR 42, GB 41, US 41, BE 39). The other 37 were not crawled: 33 had no publisher site in the reviewed seed list, and 4 were not reached. With publisher evidence added, the pipeline coded 117 units as having loot boxes (KR 11, GB 35, US 32, BE 39). Of these, 93 received a known disclosure code; the other 24 stayed *unknown* and, following the rules, are left out of the tests below.
 
@@ -82,7 +82,7 @@ For platforms, a single advisory applied worldwide is a low-cost way to flag loo
 
 ### 6.4 Limitations
 
-- **One platform, two collection dates.** The pilot covers only the App Store. It cannot speak to Steam or the console stores, or to odds shown inside games. Charts and listings were collected on 22 November 2026 and publisher sites on 7 December, because the first crawl silently fetched no pages after a change in the crawling library and had to be re-run. Publisher-side codes therefore describe sites as they stood 15 days after the charts, which breaks the single-snapshot design; the full study will collect everything on one date.
+- **One platform, two collection dates.** The pilot covers only the App Store. It cannot speak to Steam or the console stores, or to odds shown inside games. Charts and listings were collected on November 22, 2026, and publisher sites on December 7, because the first crawl silently fetched no pages after a change in the crawling library and had to be re-run. Publisher-side codes therefore describe sites as they stood 15 days after the charts, which breaks the single-snapshot design; the full study will collect everything on one date.
 - **Small numbers on publisher sites.** Two units with odds, 37 units not crawled and one title shared across all four markets give the regime comparisons little power. Non-significant results here are not evidence of no difference, and the one significant result (the PDI) rests on three units.
 - **A rule set after seeing the data.** The minimum-rates thresholds for numeric odds (0.3-draft) were chosen after five false positives were found by hand in this pilot. They may now miss very short odds tables (an item with two outcomes, for example). The validation sample has to test it, and the full snapshot should use the validated rule without further tuning.
 - **Odds pages not archived publicly.** The design saves odds pages to the Wayback Machine. The pilot kept private local captures instead; the full study should restore public archiving so others can check every code.
