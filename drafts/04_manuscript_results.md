@@ -90,10 +90,10 @@ For platforms, a single advisory applied worldwide is a low-cost way to flag loo
 - **Language of listings.** Belgian listings were retrieved in the storefront's default language. A player's device language may change what they see.
 - **Text only.** Notices or odds that appear only in screenshots or videos are not captured.
 - **Association, not causation.** Markets differ in many ways besides regulation, and multinational games dominate every chart.
-- **Terms and permission.** The App Store was unlocked for this pilot pending the instructor's guidance on store terms (§4.8). If that guidance is negative, the pilot data will be withdrawn and the App Store sampled from a chart tracker.
+- **Terms and permission.** The App Store was unlocked for this pilot pending a ruling on its terms (§4.8). If that ruling is negative, the pilot data will be withdrawn and the App Store sampled from a chart tracker.
 
 ## 7 Conclusion
 
 This draft sets out a four-regime, five-platform audit of loot box odds disclosure and reports a pilot on the iPhone App Store, including a crawl of publishers' websites. In the pilot, no listing in any market showed odds. Apple's platform-wide "Loot Boxes" advisory flagged most top-grossing games in the UK, the US and Belgium, and flagged them identically across those markets. Publishers' own descriptions declared loot boxes more often in the UK and Belgium than in the US, and Korean listings used the statute's "probability-type item" notice. On publishers' websites, odds were found for only 2 of 93 loot-box units with a known code, one in Korea and one in Belgium. Across all four regimes, players were told that loot boxes exist far more often than they were told the odds. A validated, single-date snapshot that adds Steam and the console stores will test whether these patterns hold, and whether stronger rules bring odds closer to the moment a player decides to pay.
 
-**[Acknowledgements, data availability statement and author contribution statement to be added.]**
+**Data availability.** The coded dataset (`data/processed/coded_units.csv`), codebook, keyword dictionary and all code are openly available at https://github.com/ndroger1/loot-box-odds-audit (code under the MIT licence; data and codebook under CC BY 4.0). Raw page captures are kept privately as evidence and are not redistributed.

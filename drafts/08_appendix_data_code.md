@@ -54,7 +54,7 @@ The pilot showed that Apple now attaches a **"Loot Boxes" content advisory** to 
 
 | Store | Decision for this draft | Basis |
 |---|---|---|
-| App Store | Unlocked for the pilot only | Public Lookup API with a stated rate limit; Apple's media-services terms restrict automated analysis; awaiting the instructor's guidance |
+| App Store | Unlocked for the pilot only | Public Lookup API with a stated rate limit; Apple's media-services terms restrict automated analysis; awaiting a ruling on whether automated collection is acceptable |
 | Steam | Locked | Undocumented endpoints; Subscriber Agreement §4.C bars automated interaction |
 | PlayStation | Locked | Website terms §10 prohibit web scraping and data mining |
 | Xbox | Locked | Services Agreement §3.a(vi) lists impermissible scraping |

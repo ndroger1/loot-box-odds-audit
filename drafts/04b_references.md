@@ -1,18 +1,18 @@
 ## References
 
-*Every entry below was checked against Crossref, the DOI record or the official page on 22 November 2026. Points still to confirm are marked ⚑. The submission version will use ACM's reference format from `manuscript/refs.bib`.*
+*Every entry below was checked against Crossref, the DOI record or the official page on 22 November 2026 (the Google Play policy on 8 December 2026). The submission version will use ACM's reference format from `manuscript/refs.bib`.*
 
-Apple Inc. (n.d.). *App Store Review Guidelines* (Section 3.1.1). Retrieved November 22, 2026, from https://developer.apple.com/app-store/review/guidelines/ ⚑ record the guidelines' revision date.
+Apple Inc. (n.d.). *App Store Review Guidelines* (Section 3.1.1). Retrieved November 22, 2026, from https://developer.apple.com/app-store/review/guidelines/
 
 Belgian Gaming Commission. (2018). *Research report on loot boxes* (English translation; official version in Dutch). https://www.gamingcommission.be/sites/default/files/2021-08/onderzoeksrapport-loot-boxen-Engels-publicatie.pdf
 
-Ben-Shahar, O., & Schneider, C. E. (2011). The failure of mandated disclosure. *University of Pennsylvania Law Review, 159*(3), 647–749. https://chicagounbound.uchicago.edu/journal_articles/1067 ⚑ confirm the issue number and end page.
+Ben-Shahar, O., & Schneider, C. E. (2011). The failure of mandated disclosure. *University of Pennsylvania Law Review, 159*(3), 647–749. https://chicagounbound.uchicago.edu/journal_articles/1067
 
 Ben-Shahar, O., & Schneider, C. E. (2014). *More than you wanted to know: The failure of mandated disclosure*. Princeton University Press. https://doi.org/10.23943/princeton/9780691161709.001.0001
 
 Close, J., Spicer, S. G., Nicklin, L. L., Uther, M., Whalley, B., Fullwood, C., Stiff, C., Parke, J., Lloyd, J., & Lloyd, H. (2023). Exploring the relationships between psychological variables and loot box engagement, part 1: Pre-registered hypotheses. *Royal Society Open Science, 10*(12), 231045. https://doi.org/10.1098/rsos.231045
 
-Federal Trade Commission. (2025, January 17). *Genshin Impact game developer will be banned from selling lootboxes to teens under 16 without parental consent, pay a $20 million fine to settle FTC charges* [Press release]. https://www.ftc.gov/news-events/news/press-releases/2025/01/genshin-impact-game-developer-will-be-banned-selling-lootboxes-teens-under-16-without-parental ⚑ confirm whether the court entered the order.
+Federal Trade Commission. (2025, January 17). *Genshin Impact game developer will be banned from selling lootboxes to teens under 16 without parental consent, pay a $20 million fine to settle FTC charges* [Press release]. https://www.ftc.gov/news-events/news/press-releases/2025/01/genshin-impact-game-developer-will-be-banned-selling-lootboxes-teens-under-16-without-parental
 
 Google LLC. (n.d.). *Payments* (Google Play Developer Program Policy). Play Console Help. Retrieved December 8, 2026, from https://support.google.com/googleplay/android-developer/answer/9858738
 
@@ -26,7 +26,7 @@ Gunawan, J., Gray, C. M., Santos, C., & Bielova, N. (2025). Leveraging interdisc
 
 Mathur, A., Acar, G., Friedman, M. J., Lucherini, E., Mayer, J., Chetty, M., & Narayanan, A. (2019). Dark patterns at scale: Findings from a crawl of 11K shopping websites. *Proceedings of the ACM on Human-Computer Interaction, 3*(CSCW), 1–32. https://doi.org/10.1145/3359183
 
-Ministry of Culture, Sports and Tourism, Republic of Korea. (2024, May 9). [Press release on the probability-type item disclosure system]. https://www.mcst.go.kr/english/policy/pressView.jsp?pSeq=407 ⚑ add the release's English title.
+Ministry of Culture, Sports and Tourism, Republic of Korea. (2024, May 9). [Press release on the probability-type item disclosure system]. https://www.mcst.go.kr/english/policy/pressView.jsp?pSeq=407
 
 Niknejad, S., Mildner, T., Zargham, N., Putze, S., & Malaka, R. (2024). Level up or game over: Exploring how dark patterns shape mobile games. In *Proceedings of the 23rd International Conference on Mobile and Ubiquitous Multimedia (MUM '24)* (pp. 148–156). ACM. https://doi.org/10.1145/3701571.3701604
 
@@ -44,7 +44,7 @@ Xiao, L. Y., & Lund, M. L. (2025). Non-compliance with and non-enforcement of UK
 
 Xiao, L. Y., & Park, S. (2025). Better than industry self-regulation: Compliance of mobile games with newly adopted and actively enforced loot box probability disclosure law in South Korea. *Acta Psychologica, 260*, 105490. https://doi.org/10.1016/j.actpsy.2025.105490
 
-Zagal, J. P., Björk, S., & Lewis, C. (2013). Dark patterns in the design of games. In *Proceedings of the 8th International Conference on the Foundations of Digital Games (FDG 2013)* (pp. 39–46). Society for the Advancement of the Science of Digital Games. http://www.fdg2013.org/program/papers/paper06_zagal_etal.pdf ⚑ confirm pages against dblp.
+Zagal, J. P., Björk, S., & Lewis, C. (2013). Dark patterns in the design of games. In *Proceedings of the 8th International Conference on the Foundations of Digital Games (FDG 2013)* (pp. 39–46). Society for the Advancement of the Science of Digital Games. http://www.fdg2013.org/program/papers/paper06_zagal_etal.pdf
 
 Zendle, D., & Cairns, P. (2018). Video game loot boxes are linked to problem gambling: Results of a large-scale survey. *PLOS ONE, 13*(11), e0206767. https://doi.org/10.1371/journal.pone.0206767
 

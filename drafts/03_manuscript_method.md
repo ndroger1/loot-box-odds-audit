@@ -18,7 +18,7 @@ In each of the four markets (KR, GB, US, BE) the sample is drawn from the best-s
 
 The full design gives up to 700 units (175 per market). Where a store's chart cannot be collected automatically, the chart is taken from a chart tracker instead; where a scraper fails outright, that store is cut to its top 10 from a tracker, so that collection problems shrink a cell instead of delaying the study. Every unit records how its chart was obtained.
 
-**Pilot snapshot (this draft).** For the peer-review draft, only the App Store was collected. The store-terms review (§4.8) left the other four storefronts locked pending the instructor's guidance, and no chart-tracker exports had been obtained. The pilot sample is therefore the top 50 grossing games on the iPhone App Store in each market on 22 November 2026: 200 units.
+**Pilot snapshot.** For the pilot, only the App Store was collected. The store-terms review (§4.8) left the other four storefronts locked pending a ruling on their terms, and no chart-tracker exports had been obtained. The pilot sample is therefore the top 50 grossing games on the iPhone App Store in each market on 22 November 2026: 200 units.
 
 ### 4.3 Data collection
 
@@ -50,7 +50,7 @@ A stratified random 20% sample of units (stratified by market and platform, seed
 
 ### 4.6 Public Disclosure Index
 
-The Public Disclosure Index (PDI) summarises disclosure quality on a 0–10 scale for units with loot boxes. It awards one point each for: odds disclosed; odds on the store page; odds within two clicks; odds within one click; odds in the market's language; odds linked to real-money prices; pity or guarantee mechanics disclosed; a random-items label; at least two distinct rates; and a full rate table (at least five rates). The index is computed only when no component is unknown; a lower and upper bound (unknowns scored 0 or 1) is reported for sensitivity. **The weighting and thresholds are a draft and are among the points on which feedback is sought.**
+The Public Disclosure Index (PDI) summarises disclosure quality on a 0–10 scale for units with loot boxes. It awards one point each for: odds disclosed; odds on the store page; odds within two clicks; odds within one click; odds in the market's language; odds linked to real-money prices; pity or guarantee mechanics disclosed; a random-items label; at least two distinct rates; and a full rate table (at least five rates). The index is computed only when no component is unknown; a lower and upper bound (unknowns scored 0 or 1) is reported for sensitivity. The weighting and thresholds are provisional.
 
 ### 4.7 Analysis
 
@@ -62,4 +62,4 @@ Units coded *unknown* are dropped from each test and the number dropped is repor
 
 ### 4.8 Ethics, store terms and data availability
 
-The study uses public commercial material only and involves no human participants. Before any store was collected, each storefront's terms of use were read and the relevant clauses recorded (`config/terms_review.md`). The PlayStation, Xbox and Nintendo website terms prohibit automated collection, so those stores will be sampled from chart trackers or a narrower manually collected sample. Steam's store endpoints are undocumented, and Apple's media-services terms restrict automated "analysis" of its services even though Apple publishes the Lookup API for public use; both are awaiting the instructor's guidance. The App Store was unlocked for the pilot only, and its data will be dropped if that guidance is negative. Code is released under the MIT licence and the derived dataset and codebook under CC BY 4.0.
+The study uses public commercial material only and involves no human participants. Before any store was collected, each storefront's terms of use were read and the relevant clauses recorded (`config/terms_review.md`). The PlayStation, Xbox and Nintendo website terms prohibit automated collection, so those stores will be sampled from chart trackers or a narrower manually collected sample. Steam's store endpoints are undocumented, and Apple's media-services terms restrict automated "analysis" of its services even though Apple publishes the Lookup API for public use; both are awaiting a ruling on whether automated collection is acceptable. The App Store was unlocked for the pilot only, and its data will be dropped if that ruling is negative. Code is released under the MIT licence and the derived dataset and codebook under CC BY 4.0.
