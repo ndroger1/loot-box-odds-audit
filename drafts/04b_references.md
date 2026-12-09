@@ -14,6 +14,8 @@ Close, J., Spicer, S. G., Nicklin, L. L., Uther, M., Whalley, B., Fullwood, C., 
 
 Federal Trade Commission. (2025, January 17). *Genshin Impact game developer will be banned from selling lootboxes to teens under 16 without parental consent, pay a $20 million fine to settle FTC charges* [Press release]. https://www.ftc.gov/news-events/news/press-releases/2025/01/genshin-impact-game-developer-will-be-banned-selling-lootboxes-teens-under-16-without-parental ⚑ confirm whether the court entered the order.
 
+Google LLC. (n.d.). *Payments* (Google Play Developer Program Policy). Play Console Help. Retrieved December 8, 2026, from https://support.google.com/googleplay/android-developer/answer/9858738
+
 Garea, S. S., Drummond, A., Sauer, J. D., Hall, L. C., & Williams, M. N. (2021). Meta-analysis of the relationship between problem gambling, excessive gaming and loot box spending. *International Gambling Studies, 21*(3), 460–479. https://doi.org/10.1080/14459795.2021.1914705
 
 Gray, C. M., Kou, Y., Battles, B., Hoggatt, J., & Toombs, A. L. (2018). The dark (patterns) side of UX design. In *Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems* (pp. 1–14). ACM. https://doi.org/10.1145/3173574.3174108
