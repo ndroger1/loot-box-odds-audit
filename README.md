@@ -4,7 +4,23 @@ An empirical audit of how top-grossing video games show loot box odds to players
 
 SDS 570 capstone, Arizona State University.
 
-> **Status (8 December 2026): final SDS 570 capstone submission, with pilot results.** The collection, coding and analysis pipeline is built and tested, and every deliverable is complete. The results come from a pilot on the **iPhone App Store** only: charts and listings collected 22 November 2026, publishers' websites crawled 7 December 2026 (`logs/RUN_NOTES.md` explains the 15-day gap). Steam and the console stores are on hold pending a ruling on their terms of use (`config/terms_review.md`). All codes are **provisional**: the odds rule was tightened after a hand check found false positives (rules 0.3-draft, `codebook/rule_revisions.md`), and the 40-unit validation sample is drawn (`codebook/validation_sample.csv`) but not yet hand-coded.
+## Where to find each grading criterion
+
+The whole project is in one Word file, [`Nick_Rogers_Capstone_Full_Draft.docx`](drafts/Nick_Rogers_Capstone_Full_Draft.docx), with the Markdown sources in [`drafts/`](drafts/). The competency statement is submitted with it as a separate document.
+
+| Criterion | Where to find it |
+|---|---|
+| **Mastery: Empirical Social Research** | The journal manuscript for *Games: Research and Practice*: introduction, literature and research questions ([§1–3](drafts/02_manuscript_front.md)), method ([§4](drafts/03_manuscript_method.md)), results, discussion and conclusion ([§5–7](drafts/04_manuscript_results.md)). Open dataset [`data/processed/coded_units.csv`](data/processed/coded_units.csv) and [`codebook/`](codebook/) |
+| **Proficiency: Data Ethics and Policy** | Policy brief for the FTC Bureau of Consumer Protection ([Appendix A](drafts/05_policy_brief.md)); ethics and store terms in manuscript [§4.8](drafts/03_manuscript_method.md) and [`config/terms_review.md`](config/terms_review.md); [Data collection ethics](#data-collection-ethics) below |
+| **Proficiency: Exploratory and Computational Data Analysis** | Collectors in [`scrapers/`](scrapers/), coding in [`coding/`](coding/), statistical tests in [`analysis/`](analysis/); [`notebooks/`](notebooks/), run in order, each with a "Wrong turns" section; lay narrative of the analysis and its wrong turns ([Appendix B](drafts/06_lay_narrative.md)) |
+| **Proficiency: Theory Application and Critique** | Mandated-disclosure theory (Ben-Shahar & Schneider, 2011, 2014) applied in manuscript [§1–2](drafts/02_manuscript_front.md) and critiqued against the findings in [§6.1](drafts/04_manuscript_results.md) |
+| **Proficiency: Public Explanation** | Explainer for parents and young players ([Appendix C](drafts/07_explainer.md)), published on the [website](https://ndroger1.github.io/loot-box-odds-audit/explainer.html) and open for comments on the [Issues page](https://github.com/ndroger1/loot-box-odds-audit/issues) |
+| **Grounded in peer-reviewed literature** | Background and related work in manuscript [§2](drafts/02_manuscript_front.md) (harms, compliance audits, dark patterns, regulatory regimes); [reference list](drafts/04b_references.md) in APA 7 (24 sources, 18 of them scholarly journal articles, conference papers or books) |
+| **Complete, polished project** | [`Nick_Rogers_Capstone_Full_Draft.docx`](drafts/Nick_Rogers_Capstone_Full_Draft.docx): manuscript, references and Appendices A–D in one file; [project website](https://ndroger1.github.io/loot-box-odds-audit/) with a searchable results table |
+| **Public repository with a clear README** | This README: summary (above), [pilot findings](#pilot-findings-iphone-app-store-provisional), [how the repository is laid out](#repository-layout) and [how to reproduce the analysis](#reproducing-the-analysis); data and code notes in [Appendix D](drafts/08_appendix_data_code.md) |
+| **Organization contact** | Not applicable: the project did not involve an outside organization |
+
+> **Status (December 8, 2026): final SDS 570 capstone submission, with pilot results.** The collection, coding and analysis pipeline is built and tested, and every deliverable is complete. The results come from a pilot on the **iPhone App Store** only: charts and listings collected November 22, 2026, publishers' websites crawled December 7, 2026 (`logs/RUN_NOTES.md` explains the 15-day gap). Steam and the console stores are on hold pending a ruling on their terms of use (`config/terms_review.md`). All codes are **provisional**: the odds rule was tightened after a hand check found false positives (rules 0.3-draft, `codebook/rule_revisions.md`), and the 40-unit validation sample is drawn (`codebook/validation_sample.csv`) but not yet hand-coded.
 >
 > **Deliverables**
 >
@@ -20,16 +36,16 @@ SDS 570 capstone, Arizona State University.
 
 ## Pilot findings (iPhone App Store, provisional)
 
-Top 50 grossing iPhone games in each market (200 title–market units). Listings collected 22 November 2026; publisher sites crawled 7 December 2026. Automated codes, not yet validated.
+Top 50 grossing iPhone games in each market (200 title–market units). Listings collected November 22, 2026; publisher sites crawled December 7, 2026. Automated codes, not yet validated.
 
 ![App Store pilot: store-listing signals by market](figures/pilot_fig1_store_signals_by_market.png)
 
 - **No listing in any market showed loot box odds.**
-- **Publisher websites almost never showed odds.** A crawl of publishers' sites (7 December 2026) found odds for 2 of 93 loot-box units with a known code: Korea 1 of 11, UK 0 of 29, US 0 of 25, Belgium 1 of 28 (p = .40). The first rule set flagged seven; a hand check found five false positives, so numeric odds now need at least three rates near an odds term (rules 0.3-draft, `codebook/rule_revisions.md`).
+- **Publisher websites almost never showed odds.** A crawl of publishers' sites (December 7, 2026) found odds for 2 of 93 loot-box units with a known code: Korea 1 of 11, UK 0 of 29, US 0 of 25, Belgium 1 of 28 (p = .40). The first rule set flagged seven; a hand check found five false positives, so numeric odds now need at least three rates near an odds term (rules 0.3-draft, `codebook/rule_revisions.md`).
 - **Apple's "Loot Boxes" advisory** appeared on 60% of top games in the UK, 56% in the US and 68% in Belgium, where paid loot boxes are formally banned. It is identical for the same game across markets, and Korean listings don't show it.
 - **Publishers' own descriptions** declared loot boxes more often in the UK (32%) and Belgium (40%) than in the US (18%). Four games declared them in the UK and Belgium but not in the US.
 - **Korean listings** used the statute's "contains probability-type items" notice (5 of 50), without giving rates.
-- **All 50 Belgian listings were in English.** This may be an artefact of querying without a language parameter; the next run will check.
+- **All 50 Belgian listings were in English.** This may be an artifact of querying without a language parameter; the next run will check.
 
 ![Publisher-site odds disclosure by regime](figures/fig1_disclosure_by_platform_regime.png)
 
