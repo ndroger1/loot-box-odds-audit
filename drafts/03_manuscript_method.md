@@ -40,7 +40,7 @@ The rules are deliberately conservative:
 - **Odds disclosed** is *yes* only if at least three distinct percentages appear within 300 characters of odds terms (five if the only odds terms nearby are broad ones such as "odds"), so that a page that merely mentions "probability", or gives a stray percentage beside it, does not count as a disclosure. (The first rule set required one percentage; §5.5 explains the change.)
 - **Clicks to odds** is the crawl depth of the shallowest page with numeric odds; odds on the store page count as zero clicks.
 - **Price-linked**, **market language** and **pity disclosed** describe the odds themselves and are *not applicable* when odds are not disclosed.
-- Two **dark-pattern candidates** are flagged for hand checking against the Gray et al. [2024] ontology: obstruction (three or more clicks to odds) and language barrier (odds not in the market's language).
+- Two **dark-pattern candidates** are flagged for hand checking against the Gray et al. (2024) ontology: obstruction (three or more clicks to odds) and language barrier (odds not in the market's language).
 
 Unclear cases are coded *unknown* and never guessed. The full definitions are in the codebook (Appendix D).
 

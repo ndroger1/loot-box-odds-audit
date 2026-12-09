@@ -136,6 +136,7 @@ def build() -> Path:
     for section in doc.sections:
         section.left_margin = section.right_margin = Inches(1)
     files = sorted(HERE.glob("0*.md"))
+    in_refs = False
     for k, path in enumerate(files):
         if k:
             doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
@@ -168,6 +169,7 @@ def build() -> Path:
                 level = len(m.group(1))
                 h = doc.add_heading(level=min(level, 3) if level > 1 else 0 if k == 0 else 1)
                 add_inline(h, m.group(2))
+                in_refs = m.group(2).strip().lower() == "references"
             elif m := re.match(r"^!\[(.*?)\]\((.*?)\)", s):
                 img = (HERE / m.group(2)).resolve()
                 if img.exists():
@@ -193,7 +195,11 @@ def build() -> Path:
                         r"^(#|\||[-*]\s|\d+\.\s|!\[|>|---)", lines[i + 1].strip()):
                     i += 1
                     para.append(lines[i].strip())
-                add_inline(doc.add_paragraph(), " ".join(para))
+                par = doc.add_paragraph()
+                add_inline(par, " ".join(para))
+                if in_refs:  # APA hanging indent
+                    par.paragraph_format.left_indent = Inches(0.5)
+                    par.paragraph_format.first_line_indent = Inches(-0.5)
             i += 1
     black_times(doc)
     doc.save(OUT)
