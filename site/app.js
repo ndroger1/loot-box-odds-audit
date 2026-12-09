@@ -86,6 +86,9 @@ fetch("data/coded_units.csv")
   .then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); })
   .then((text) => {
     state.rows = parseCSV(text);
+    // List only the platforms that have rows, so no filter choice gives an empty table.
+    const platforms = [...new Set(state.rows.map((r) => r.platform).filter(Boolean))].sort();
+    platforms.forEach((p) => { const o = document.createElement("option"); o.textContent = p; $("platform").append(o); });
     const date = state.rows[0]?.snapshot_date;
     $("status").textContent = date ? `Snapshot date: ${date}. ${state.rows.length} title-platform-market rows.` : "";
     render();
