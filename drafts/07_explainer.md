@@ -61,14 +61,14 @@ We use computer programs to collect public store pages and company websites, the
 
 ## What we've found so far ▲
 
-We started with the 50 top-earning games on the iPhone App Store in each country: 200 games in all, counting each game once per country. First we looked at their store pages (the page you see before you download), on 22 November 2026. Here's what those pages told players:
+We started with the 50 top-earning games on the iPhone App Store in each country: 200 games in all, counting each game once per country. First we looked at their store pages (the page you see before you download), on November 22, 2026. Here's what those pages told players:
 
 - **Not one store page showed the odds.** That was true in all four countries. To find odds, you have to look inside the game or on the company's website.
 - **Most top games have loot boxes, and Apple says so.** Apple now adds a "Loot Boxes" note to the store page. It appeared on more than half of the top games in the US (56%) and the UK (60%), and on even more in Belgium (68%), where paid loot boxes are supposed to be banned.
 - **The same game can say different things in different countries.** Some games wrote "contains loot boxes" in their UK and Belgian descriptions but not in their American one.
 - **In Korea, games used the law's own words.** Some Korean store pages said the game "contains probability-type items," the legal term for loot boxes. But they still didn't give the odds.
 
-Next, on 7 December 2026, our program visited the game companies' own websites, following links from the home page the way a visitor would, and looked for pages that list odds. It reached the websites for 163 of the 200 games. Here's what it found:
+Next, on December 7, 2026, our program visited the game companies' own websites, following links from the home page the way a visitor would, and looked for pages that list odds. It reached the websites for 163 of the 200 games. Here's what it found:
 
 - **Odds were almost never there.** Of the 93 games with loot boxes that the program could classify, only **2** had a page showing odds: one in Korea and one in Belgium. None of the UK or US games did.
 - **No country stood out.** Korea, the country with a law, had one; Belgium, where paid loot boxes are supposed to be banned, had the other. With numbers this small, we can't say any set of rules works better.
@@ -125,4 +125,4 @@ This explainer is part of an open research project. You can search the results g
 - *South Korea: 한국도박문제예방치유원 helpline, 1336 (free, every day of the year).*
 - *Belgium: SOS Jeux / SOS Gokken, 0800 35 777 (listed by the Belgian Gaming Commission). In Flanders, De Druglijn: 1850.*
 
-*Helplines checked on official websites on 8 December 2026.*
+*Helplines checked on official websites on December 8, 2026.*
