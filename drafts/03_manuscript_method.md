@@ -2,7 +2,7 @@
 
 ### 4.1 Design and unit of analysis
 
-The study is a cross-sectional compliance audit with a single snapshot date for all collection. The unit of analysis is **one title on one platform in one market**: *Genshin Impact* on the iPhone App Store in Korea is one unit, and the same game on the App Store in Belgium is another. This unit lets the same title be compared across markets (RQ3) while keeping each market's storefront, language and legal context attached to the observation.
+The study is a cross-sectional compliance audit designed around a single snapshot date for all collection. (The pilot reported here departed from this: publisher sites were crawled 15 days after the charts; §6.4.) The unit of analysis is **one title on one platform in one market**: *Genshin Impact* on the iPhone App Store in Korea is one unit, and the same game on the App Store in Belgium is another. This unit lets the same title be compared across markets (RQ3) while keeping each market's storefront, language and legal context attached to the observation.
 
 ### 4.2 Sample
 
@@ -26,9 +26,9 @@ Collection is automated and runs in three stages, each written in Python and rel
 
 1. **Charts.** The App Store chart comes from Apple's top-grossing feed, requested per country with the games genre. The Steam chart comes from Steam's weekly top-sellers service. Console charts are read from each store's public best-seller pages with a headless browser (Playwright), or taken from a chart tracker.
 2. **Store pages.** For each charted title, the store listing is collected in the market's storefront: through Apple's iTunes Lookup API (with the market's country code), Steam's store API (with the market's country and language), and the public product pages of the console stores. The collector keeps the description, age rating, content advisories, any "Includes Random Items" label and purchase information.
-3. **Publisher websites.** A crawler (Scrapy) starts at each publisher's official site and support pages, found from store-listing links and reviewed by hand. It crawls breadth-first, so the depth at which a page is first reached equals the fewest clicks needed to get there from the start page. This **crawl depth is the measure of clicks to odds** for RQ2. The design saves pages with odds-related terms to the Internet Archive's Wayback Machine, so every code can be traced to an archived page. In the pilot they were kept as private local captures instead, referenced from each record (§6.4).
+3. **Publisher websites.** A crawler (Scrapy) starts at each publisher's official site and support pages, found from store-listing links and reviewed by hand. It crawls breadth-first, so the depth at which a page is first reached equals the fewest clicks needed to get there from the start page. This **crawl depth is the measure of clicks to odds** for RQ2. The crawl stops at a depth of four clicks and at about 300 pages per site in each market, so odds deeper than four clicks, or on a large site beyond the page cap, are not found. In the pilot, 30 of the 214 site–market crawls reached the page cap. The design saves pages with odds-related terms to the Internet Archive's Wayback Machine, so every code can be traced to an archived page. In the pilot they were kept as private local captures instead, referenced from each record (§6.4).
 
-**Collection rules.** Official APIs are used in preference to scraping. Every request checks robots.txt, is rate-limited (one request every three seconds per host, which matches Apple's stated limit for its Search API), and carries a User-Agent that names the project and a contact point. Only public pages are collected; the collectors never log in, keep no cookies and collect no player data, accounts, reviews or user-generated content. Raw captures are kept privately as evidence; only derived codes are published. Every record carries its snapshot date, source and retrieval timestamp.
+**Collection rules.** Official APIs are used in preference to scraping. Every request checks robots.txt, is rate-limited (a three-second delay between requests to the same host, randomised between about 1.5 and 4.5 seconds on publisher sites, which keeps within Apple's stated limit for its Search API), and carries a User-Agent that names the project and a contact point. Only public pages are collected; the collectors never log in, the publisher crawler keeps no cookies, and nothing collects player data, accounts, reviews or user-generated content. Raw captures are kept privately as evidence; only derived codes are published. Every record carries its snapshot date, source and retrieval timestamp.
 
 ### 4.4 Automated coding
 
@@ -46,7 +46,7 @@ Unclear cases are coded *unknown* and never guessed. The full definitions are in
 
 ### 4.5 Validation
 
-A stratified random 20% sample of units (stratified by market and platform, seed fixed for reproducibility) is coded by hand from the archived pages, without seeing the automated codes. Agreement is reported as precision and recall for each binary code and as Krippendorff's alpha. If agreement is not acceptable, the rules are revised and the full dataset re-coded, and each revision is logged with its before-and-after agreement (`codebook/rule_revisions.md`). One revision has already been made: version 0.1 left titles that hid their odds without an index score, which would have removed the least-disclosing games from the comparison; version 0.2 fixed this before any data were collected.
+A stratified random 20% sample of units (stratified by market and platform, seed fixed for reproducibility) is coded by hand from the saved pages, without seeing the automated codes. In this draft the 40-unit pilot sample has been drawn but not yet coded. Agreement is reported as precision and recall for each binary code and as Krippendorff's alpha. If agreement is not acceptable, the rules are revised and the full dataset re-coded, and each revision is logged with its before-and-after agreement (`codebook/rule_revisions.md`). Two revisions have been made so far. Version 0.1 left titles that hid their odds without an index score, which would have removed the least-disclosing games from the comparison; version 0.2 fixed this before any data were collected. Version 0.3 raised the number of rates needed for numeric odds after a hand check of the pilot's flagged pages (§5.5); it was made after seeing the data and has not yet been checked against the validation sample.
 
 ### 4.6 Public Disclosure Index
 
@@ -58,7 +58,7 @@ The Public Disclosure Index (PDI) summarises disclosure quality on a 0–10 scal
 - **RQ2.** Kruskal–Wallis tests on clicks to odds by regime; tables of placement, format, price linkage and dark-pattern candidates.
 - **RQ3.** For titles present in every market: Cochran's Q and pairwise McNemar tests on disclosure, Friedman and pairwise Wilcoxon tests on the PDI, and a logistic regression of disclosure on market and platform with standard errors clustered by title.
 
-Units coded *unknown* are dropped from each test and the number dropped is reported. All analysis code is in `analysis/`; the notebooks reproduce every step from raw data to figures.
+Units coded *unknown* are dropped from each test and the number dropped is reported. Tests that cannot be computed on the data (for example, too few titles shared across markets, or a regression that does not converge) are reported as such rather than forced. All analysis code is in `analysis/`; the notebooks reproduce every step from raw data to figures.
 
 ### 4.8 Ethics, store terms and data availability
 
