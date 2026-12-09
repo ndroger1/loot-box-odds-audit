@@ -5,7 +5,7 @@
 | **To** | Bureau of Consumer Protection, Federal Trade Commission |
 | **From** | Nick Rogers, Arizona State University (SDS 570 capstone) |
 | **Subject** | Making loot box odds disclosure work for players: evidence from a four-country audit |
-| **Status** | Draft for peer review. Findings marked ▲ come from a one-platform pilot and will be replaced with full-snapshot results. |
+| **Status** | Findings marked ▲ come from a one-platform pilot and will be replaced with full-snapshot results. |
 
 ## The issue
 
@@ -52,4 +52,4 @@ These are findings for one platform. The full audit adds Steam and consoles, a s
 
 ## Limitations
 
-The audit sees only what is public and textual: odds shown inside a game client or only in images are not captured, and the pilot covers one platform. Associations between regimes and disclosure are not proof that regulation caused the differences. Full results, data and code: **[repository link]**.
+The audit sees only what is public and textual: odds shown inside a game client or only in images are not captured, and the pilot covers one platform. Associations between regimes and disclosure are not proof that regulation caused the differences. Full results, data and code: https://github.com/ndroger1/loot-box-odds-audit.

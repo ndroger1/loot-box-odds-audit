@@ -56,11 +56,11 @@ The crawler reached publisher sites for 163 of the 200 units (KR 42, GB 41, US 4
 
 ![Figure 3. Clicks from the publisher start page to the odds page, for the two units with odds (shortest path found by a breadth-first crawl).](../figures/fig3_clicks_to_odds_by_regime.png)
 
-**Public Disclosure Index.** The PDI could be computed for 93 units. It was 0 for 90 of them; the mean was 0.11 out of 10 and the highest score was 5 (Figure 4). Mean scores were 0.45 in Korea (n = 11), 0.18 in Belgium (n = 28) and 0 in the UK (n = 29) and the US (n = 25). The difference reached conventional significance (Kruskal–Wallis H = 9.39, p = .025, ε² = .07), but it rests on only three units with a score above zero, two in Korea and one in Belgium, and would not survive a single recode. I do not treat it as evidence that regimes differ.
+**Public Disclosure Index.** The PDI could be computed for 93 units. It was 0 for 90 of them; the mean was 0.11 out of 10 and the highest score was 5 (Figure 4). Mean scores were 0.45 in Korea (n = 11), 0.18 in Belgium (n = 28) and 0 in the UK (n = 29) and the US (n = 25). The difference reached conventional significance (Kruskal–Wallis H = 9.39, p = .025, ε² = .07), but it rests on only three units with a score above zero, two in Korea and one in Belgium, and would not survive a single recode. I do not treat it as evidence that regimes differ. The 24 units with an unknown component had no score; scoring their unknown components as 0 or as 1 (§4.6) puts the mean across all 117 loot-box units between 0.11 and 1.34, so how those units are resolved matters more than any difference between regimes.
 
 ![Figure 4. Public Disclosure Index (0–10) by regime for title–market units with loot boxes (rules 0.3-draft; n = 93).](../figures/fig2_pdi_by_regime.png)
 
-**RQ3: too few shared titles to test.** Only one title, listed as 테이스티 트레블: 합성 게임, had loot boxes and a known disclosure code in all four markets, and its publisher site disclosed odds in none of them (Figure 5). Same-title comparison of publisher-side disclosure has to wait for a larger sample; the store-listing comparison in §5.4 remains the pilot's evidence for RQ3.
+**RQ3: too few shared titles to test.** Only one title, listed as 테이스티 트레블: 합성 게임, had loot boxes and a known disclosure code in all four markets, and its publisher site disclosed odds in none of them (Figure 5). Cochran's Q, the Friedman test and the clustered logistic regression planned in §4.7 therefore could not be estimated: with one shared title there is nothing to compare, and the regression did not converge because no unit in the UK or the US disclosed odds. Same-title comparison of publisher-side disclosure has to wait for a larger sample; the store-listing comparison in §5.4 remains the pilot's evidence for RQ3.
 
 ![Figure 5. The one title with loot boxes and a known disclosure code in all four markets.](../figures/fig4_same_title_across_markets.png)
 
@@ -90,10 +90,10 @@ For platforms, a single advisory applied worldwide is a low-cost way to flag loo
 - **Language of listings.** Belgian listings were retrieved in the storefront's default language. A player's device language may change what they see.
 - **Text only.** Notices or odds that appear only in screenshots or videos are not captured.
 - **Association, not causation.** Markets differ in many ways besides regulation, and multinational games dominate every chart.
-- **Terms and permission.** The App Store was unlocked for this pilot pending the instructor's guidance on store terms (§4.8). If that guidance is negative, the pilot data will be withdrawn and the App Store sampled from a chart tracker.
+- **Terms and permission.** The App Store was unlocked for this pilot pending a ruling on its terms (§4.8). If that ruling is negative, the pilot data will be withdrawn and the App Store sampled from a chart tracker.
 
 ## 7 Conclusion
 
 This draft sets out a four-regime, five-platform audit of loot box odds disclosure and reports a pilot on the iPhone App Store, including a crawl of publishers' websites. In the pilot, no listing in any market showed odds. Apple's platform-wide "Loot Boxes" advisory flagged most top-grossing games in the UK, the US and Belgium, and flagged them identically across those markets. Publishers' own descriptions declared loot boxes more often in the UK and Belgium than in the US, and Korean listings used the statute's "probability-type item" notice. On publishers' websites, odds were found for only 2 of 93 loot-box units with a known code, one in Korea and one in Belgium. Across all four regimes, players were told that loot boxes exist far more often than they were told the odds. A validated, single-date snapshot that adds Steam and the console stores will test whether these patterns hold, and whether stronger rules bring odds closer to the moment a player decides to pay.
 
-**[Acknowledgements, data availability statement and author contribution statement to be added.]**
+**Data availability.** The coded dataset (`data/processed/coded_units.csv`), codebook, keyword dictionary and all code are openly available at https://github.com/ndroger1/loot-box-odds-audit (code under the MIT licence; data and codebook under CC BY 4.0). Raw page captures are kept privately as evidence and are not redistributed.
