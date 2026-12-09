@@ -19,13 +19,21 @@ import pandas as pd
 
 from scrapers.records import CONFIG, INTERIM, PROCESSED, read_jsonl
 
-from .dictionary import find_terms, windows_with_language
+from .dictionary import broad_terms, find_terms, windows_with_language
 
-RULES_VERSION = "0.2-draft"
+RULES_VERSION = "0.3-draft"
 YES, NO, UNKNOWN = "yes", "no", "unknown"
 PERCENT = re.compile(r"\d{1,3}(?:[.,]\d+)?\s?%")
 MARKET_LANGS = {"KR": ("ko",), "GB": ("en",), "US": ("en",), "BE": ("nl", "fr", "de")}
 OBSTRUCTION_MIN_CLICKS = 3
+# Numeric odds need several distinct percentages near odds terms, because an odds
+# disclosure lists a rate for each possible reward (at least rare / mid / common).
+# If the only odds terms beside the rates are ones the dictionary marks as broad
+# ("odds", "kans"), more rates are needed. In the pilot, pages with one or two
+# rates, or four rates beside "odds", were stray percentages in news posts, blogs
+# and articles (rule revision 0.3-draft).
+MIN_RATES = 3
+MIN_RATES_BROAD_ONLY = 5
 
 
 # ---------------------------------------------------------------- helpers
@@ -47,8 +55,9 @@ def odds_evidence(text: str) -> dict:
     distinct rates, whether a price or a pity term is nearby, and the languages
     of those odds terms (from the dictionary)."""
     rates: set[str] = set()
-    price = pity = False
+    price = pity = specific = False
     langs: set[str] = set()
+    broad = broad_terms("odds")
     for snippet, lang in windows_with_language(text, "odds"):
         found = PERCENT.findall(snippet)
         if not found:
@@ -57,14 +66,20 @@ def odds_evidence(text: str) -> dict:
         hits = find_terms(snippet)
         price |= bool(hits["price"])
         pity |= bool(hits["pity"])
+        specific |= bool(set(hits["odds"]) - broad)
         langs.add(lang)
-    return {"rates": len(rates), "price": price, "pity": pity, "langs": langs}
+    return {"rates": len(rates), "price": price, "pity": pity, "langs": langs, "specific": specific}
+
+
+def is_numeric(ev: dict) -> bool:
+    """Does the evidence from odds_evidence() amount to numeric odds?"""
+    return ev["rates"] >= (MIN_RATES if ev["specific"] else MIN_RATES_BROAD_ONLY)
 
 
 def numeric_odds(text: str) -> tuple[bool, int, bool]:
     """(has numeric odds, number of distinct rates near odds terms, price near those rates)."""
     ev = odds_evidence(text)
-    return ev["rates"] > 0, ev["rates"], ev["price"]
+    return is_numeric(ev), ev["rates"], ev["price"]
 
 
 def language_code(langs: set[str], market: str) -> str:
@@ -100,7 +115,7 @@ def code_store(records: list[dict], market: str) -> dict:
                 "store_lootbox_terms": UNKNOWN, "store_odds_numeric": UNKNOWN,
                 "store_rates_count": None, "store_price": UNKNOWN, "store_language": UNKNOWN,
                 "store_pity": UNKNOWN, "store_evidence": ""}
-    label = lootbox = price = pity = False
+    label = lootbox = price = pity = numeric = False
     rates = 0
     langs: set[str] = set()
     for rec in records:
@@ -110,10 +125,10 @@ def code_store(records: list[dict], market: str) -> dict:
         lootbox |= bool(hits["lootbox"])
         ev = odds_evidence(text)
         rates = max(rates, ev["rates"])
+        numeric |= is_numeric(ev)
         price |= ev["price"]
         pity |= ev["pity"]
         langs |= ev["langs"]
-    numeric = rates > 0
     return {
         "store_collected": YES,
         "store_label_random_items": YES if label else NO,
@@ -159,7 +174,8 @@ def code_publisher(pages: list[dict], crawled: bool, title: str, market: str,
     about_title = [p for p in pages if key and key in norm(" ".join(
         [p.get("page_title", ""), p.get("url", ""), p.get("text", "")[:20000]]))]
     odds_pages = [p for p in about_title if p.get("odds_terms")]
-    numeric_pages = [(p, ev) for p in odds_pages if (ev := odds_evidence(p.get("text", "")))["rates"]]
+    numeric_pages = [(p, ev) for p in odds_pages
+                     if is_numeric(ev := odds_evidence(p.get("text", "")))]
     out = dict(blank, publisher_crawled=YES, pub_price=None, pub_language=None, pub_pity=None)
     out["pub_lootbox_terms"] = YES if any(p.get("lootbox_terms") for p in about_title) else NO
     out["pub_odds_page"] = YES if odds_pages else NO

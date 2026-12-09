@@ -8,7 +8,7 @@ All code, the codebook, the derived dataset and this draft's sources are in the 
 |---|---|
 | `scrapers/` | Chart, store-page and publisher-site collectors (requests, Playwright, Scrapy) and the Wayback Machine archiver |
 | `config/` | Endpoints, the store-terms gate (`sources.json`) and the store-terms review (`terms_review.md`) |
-| `coding/` | Keyword dictionary matching, coding rules (v0.2-draft), the Public Disclosure Index and validation |
+| `coding/` | Keyword dictionary matching, coding rules (v0.3-draft), the Public Disclosure Index and validation |
 | `codebook/` | Codebook, keyword dictionary (English, Korean, Dutch, French, German), index specification, rule-revision log |
 | `analysis/` | Statistical tests for RQ1–RQ3, figures, and the App Store pilot analysis (`pilot.py`) |
 | `notebooks/` | Numbered notebooks that reproduce every step, plus a Google Colab runner; each keeps a "Wrong turns" section |
@@ -23,12 +23,12 @@ python run_pipeline.py stores
 python -m analysis.pilot
 ```
 
-## Codebook summary (rules version 0.2-draft)
+## Codebook summary (rules version 0.3-draft)
 
 | Code | Values | Rule in brief |
 |---|---|---|
 | `lootbox_present` | yes / no / unknown | Any label, loot box term or numeric odds → yes; no only if store and publisher both collected and every signal absent |
-| `odds_disclosed` | yes / no / not_applicable / unknown | Odds term within 300 characters of a percentage, on the store page or publisher site |
+| `odds_disclosed` | yes / no / not_applicable / unknown | At least 3 distinct percentages within 300 characters of odds terms (5 if only broad terms such as "odds"), on the store page or publisher site |
 | `clicks_to_odds` | integer | Crawl depth of the shallowest page with numeric odds; store page = 0 |
 | `odds_placement` | store_page / publisher_site / none / unknown | Where the numeric odds were found |
 | `odds_price_linked` | yes / no / not_applicable / unknown | Real-money price within 300 characters of the odds |

@@ -125,3 +125,13 @@ def test_index_bounds():
     assert np.isnan(out["pdi"])  # one component unknown
     assert out["pdi_unknown_components"] == 1
     assert out["pdi_min"] == 6 and out["pdi_max"] == 7
+
+
+def test_stray_percentages_are_not_odds():
+    # Rule 0.3-draft: one or two rates beside an odds term, or fewer than five
+    # beside only a broad term ("odds"), are stray percentages, not a disclosure.
+    assert numeric_odds("We thought it had a probability of success of around 0.1%.")[0] is False
+    assert numeric_odds("이벤트 기간 동안 사탕XL 확률 2배, 별의모래 50% 감소")[0] is False
+    article = "The odds favour him: expected score 60.2%, he wins 83% of simulations, 8% tie, 71.2% by Elo."
+    assert numeric_odds(article) == (False, 4, False)
+    assert numeric_odds("Gacha rates: SSR 1%, SR 9%, R 90%")[0] is True

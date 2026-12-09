@@ -23,7 +23,7 @@ A pilot of the iPhone App Store (top 50 grossing games in each market, 22 Novemb
 - **Loot boxes are flagged, not explained.** Apple's "Loot Boxes" advisory appeared on 56% of top-grossing games in the US, 60% in the UK and 68% in Belgium, where paid loot boxes are supposedly banned. The advisory tells players that loot boxes exist, but not what the odds are or what a draw costs.
 - **US listings say less than UK and Belgian ones.** Publishers declared loot boxes in their own descriptions for 18% of top US games, against 32% in the UK and 40% in Belgium. Some games included the declaration in their UK and Belgian listings and left it out of the US listing.
 
-- **Odds are rare on publishers' websites too.** A crawl of publishers' sites (7 December 2026) found candidate odds pages for only 7 of 98 games with loot boxes that could be coded, one to four clicks from the start page. Korea, the only mandate, did best (2 of 12), but no difference between regimes was statistically significant.
+- **Odds are rare on publishers' websites too.** A crawl of publishers' sites (7 December 2026) found odds for only 2 of 93 games with loot boxes that could be coded: one in Korea and one in Belgium, none in the UK or the US. Neither tied the odds to a real-money price.
 
 These are findings for one platform. The full audit adds Steam and consoles, a single collection date and a hand-coded validation sample.
 
