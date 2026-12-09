@@ -42,7 +42,7 @@ The first three steps give §5.1–5.4; the rest give §5.5. The `archive` step 
 | `odds_in_market_language` | yes / no / not_applicable / unknown | Odds in the market's language (KR Korean; GB/US English; BE Dutch, French or German) |
 | `pity_disclosed` | yes / no / not_applicable / unknown | Pity or guarantee term near the odds |
 | `rates_count` | integer | Distinct percentages near odds terms |
-| `dp_obstruction_candidate` | yes / no | Clicks to odds ≥ 3 (checked by hand against Gray et al. 2024) |
+| `dp_obstruction_candidate` | yes / no | Clicks to odds ≥ 3 (checked by hand against Gray et al., 2024) |
 | `dp_language_barrier_candidate` | yes / no | Odds not in the market's language |
 | `pdi` | 0–10 | Public Disclosure Index (10 one-point components; see §4.6) |
 

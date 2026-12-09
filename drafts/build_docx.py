@@ -19,12 +19,66 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_BREAK
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
-from docx.shared import Inches, Pt, RGBColor
+from docx.shared import Inches, Pt
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 OUT = HERE / "Nick_Rogers_Capstone_Full_Draft.docx"
 INLINE = re.compile(r"(\*\*[^*]+\*\*|\*[^*\s][^*]*\*|`[^`]+`|\[[^\]]+\]\([^)]+\))")
+
+
+FONT = "Times New Roman"
+_THEME_ATTRS = ("w:asciiTheme", "w:hAnsiTheme", "w:eastAsiaTheme", "w:cstheme")
+
+
+def black_times(doc) -> None:
+    """Make every piece of text black Times New Roman: document defaults,
+    every style and every run (body, tables, headers and footers)."""
+    from docx.oxml import parse_xml
+    from docx.oxml.ns import nsdecls
+
+    def fix(rpr) -> None:
+        fonts = rpr.get_or_add_rFonts()
+        for a in _THEME_ATTRS:
+            fonts.attrib.pop(qn(a), None)
+        for a in ("w:ascii", "w:hAnsi", "w:eastAsia", "w:cs"):
+            fonts.set(qn(a), FONT)
+        color = rpr.get_or_add_color()
+        for a in ("w:themeColor", "w:themeShade", "w:themeTint"):
+            color.attrib.pop(qn(a), None)
+        color.set(qn("w:val"), "000000")
+
+    styles = doc.styles.element
+    defaults = styles.find(qn("w:docDefaults"))
+    if defaults is None:
+        defaults = parse_xml(f"<w:docDefaults {nsdecls('w')}/>")
+        styles.insert(0, defaults)
+    rpr_default = defaults.find(qn("w:rPrDefault"))
+    if rpr_default is None:
+        rpr_default = parse_xml(f"<w:rPrDefault {nsdecls('w')}><w:rPr/></w:rPrDefault>")
+        defaults.insert(0, rpr_default)
+    # Rebuild the default run properties as a typed element so the helper methods exist.
+    old = rpr_default.find(qn("w:rPr"))
+    new = parse_xml(f"<w:rPr {nsdecls('w')}/>")
+    if old is not None:
+        for child in list(old):
+            new.append(child)
+        rpr_default.remove(old)
+    rpr_default.append(new)
+    fix(new)
+    for style in doc.styles:
+        if style.type in (1, 2, 3):  # paragraph, character, table styles
+            fix(style.element.get_or_add_rPr())
+    for rpr in styles.iter(qn("w:rPr")):  # includes table styles' conditional formats
+        fix(rpr)
+    parts = [doc.element.body]
+    for section in doc.sections:
+        for hf in (section.header, section.footer, section.first_page_header,
+                   section.first_page_footer, section.even_page_header, section.even_page_footer):
+            parts.append(hf._element)
+    for part in parts:
+        for r in part.iter(qn("w:r")):
+            fix(r.get_or_add_rPr())
 
 
 def add_inline(par, text: str) -> None:
@@ -35,12 +89,10 @@ def add_inline(par, text: str) -> None:
             par.add_run(part[2:-2]).bold = True
         elif part.startswith("`") and part.endswith("`"):
             run = par.add_run(part[1:-1])
-            run.font.name = "Consolas"
             run.font.size = Pt(9.5)
         elif part.startswith("[") and "](" in part:
             label, url = part[1:-1].split("](", 1)
             run = par.add_run(f"{label} ({url})" if not url.startswith("#") else label)
-            run.font.color.rgb = RGBColor(0x1F, 0x4E, 0x99)
         elif part.startswith("*") and part.endswith("*") and len(part) > 2:
             par.add_run(part[1:-1]).italic = True
         else:
@@ -79,11 +131,12 @@ def add_table(doc, lines: list[str]) -> None:
 def build() -> Path:
     doc = Document()
     style = doc.styles["Normal"]
-    style.font.name = "Calibri"
+    style.font.name = FONT
     style.font.size = Pt(11)
     for section in doc.sections:
         section.left_margin = section.right_margin = Inches(1)
     files = sorted(HERE.glob("0*.md"))
+    in_refs = False
     for k, path in enumerate(files):
         if k:
             doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
@@ -99,7 +152,6 @@ def build() -> Path:
                 i += 1
                 while i < len(lines) and not lines[i].strip().startswith("```"):
                     run = doc.add_paragraph().add_run(lines[i])
-                    run.font.name = "Consolas"
                     run.font.size = Pt(9.5)
                     i += 1
                 i += 1
@@ -117,6 +169,7 @@ def build() -> Path:
                 level = len(m.group(1))
                 h = doc.add_heading(level=min(level, 3) if level > 1 else 0 if k == 0 else 1)
                 add_inline(h, m.group(2))
+                in_refs = m.group(2).strip().lower() == "references"
             elif m := re.match(r"^!\[(.*?)\]\((.*?)\)", s):
                 img = (HERE / m.group(2)).resolve()
                 if img.exists():
@@ -142,8 +195,13 @@ def build() -> Path:
                         r"^(#|\||[-*]\s|\d+\.\s|!\[|>|---)", lines[i + 1].strip()):
                     i += 1
                     para.append(lines[i].strip())
-                add_inline(doc.add_paragraph(), " ".join(para))
+                par = doc.add_paragraph()
+                add_inline(par, " ".join(para))
+                if in_refs:  # APA hanging indent
+                    par.paragraph_format.left_indent = Inches(0.5)
+                    par.paragraph_format.first_line_indent = Inches(-0.5)
             i += 1
+    black_times(doc)
     doc.save(OUT)
     return OUT
 

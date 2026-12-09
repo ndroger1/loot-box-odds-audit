@@ -9,7 +9,7 @@
 
 ## The issue
 
-Loot boxes are paid, randomised rewards sold inside video games. Players, many of them minors, pay real money without knowing what they will receive. Survey studies link loot box spending to problem gambling symptoms, and loot boxes appear in a large share of the highest-grossing games. In the United States, the main protection is disclosure: Apple and Google require apps to publish the odds of each item, and the Commission has used its authority over unfair and deceptive practices against a major publisher. Disclosure is only as good as its design, however. Odds that exist but are hard to find, hard to read or separated from the price of a purchase satisfy the rule without informing anyone.
+Loot boxes are paid, randomized rewards sold inside video games. Players, many of them minors, pay real money without knowing what they will receive. Survey studies link loot box spending to problem gambling symptoms, and loot boxes appear in a large share of the highest-grossing games. In the United States, the main protection is disclosure: Apple and Google require apps to publish the odds of each item, and the Commission has used its authority over unfair and deceptive practices against a major publisher. Disclosure is only as good as its design, however. Odds that exist but are hard to find, hard to read or separated from the price of a purchase satisfy the rule without informing anyone.
 
 ## What the audit does
 
@@ -31,7 +31,7 @@ These are findings for one platform. The full audit adds Steam and consoles, a s
 
 **Autonomy.** Disclosure rests on the idea that people make their own choices if they have the facts. A player can only weigh a purchase if the odds are findable before buying, readable, and connected to what the purchase costs. A table five clicks away on a support site does not support an informed choice at the moment of purchase.
 
-**Non-maleficence.** Loot boxes combine payment with chance, and the people most exposed to harm, including younger players and those with gambling problems, are the least likely to seek out a buried disclosure. Presentation choices that make odds hard to find shift risk onto the players least able to bear it. Where these choices match recognised dark patterns, such as obstruction, they are a design decision rather than an oversight.
+**Non-maleficence.** Loot boxes combine payment with chance, and the people most exposed to harm, including younger players and those with gambling problems, are the least likely to seek out a buried disclosure. Presentation choices that make odds hard to find shift risk onto the players least able to bear it. Where these choices match recognized dark patterns, such as obstruction, they are a design decision rather than an oversight.
 
 **Justice.** If the same game shows complete odds to Korean players because the law requires it, and less to American or British players, protection depends on where a player lives rather than on the product. Platform-wide rules can close that gap, but only if they set a standard for presentation, not just presence.
 

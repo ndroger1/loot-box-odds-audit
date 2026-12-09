@@ -90,7 +90,7 @@ Both games "show the odds." Only one helps you decide. Experts call designs like
 ## Tips for players
 
 - **Look before you pull.** Before buying, look for a button marked "odds," "rates," "details," "probability" or an "i" symbol near the purchase screen.
-- **Do the maths in money, not gems.** Work out what one pull costs in real money, then multiply by the number of pulls you might need. If a reward has a 1% chance, you'd need around 100 pulls on average.
+- **Do the math in money, not gems.** Work out what one pull costs in real money, then multiply by the number of pulls you might need. If a reward has a 1% chance, you'd need around 100 pulls on average.
 - **Check for pity.** If there's a guarantee, find out how many pulls it takes and whether it carries over to the next event.
 - **Set a limit first.** Decide how much you're willing to spend before you start, not while you're pulling.
 - **Remember it's random.** A near miss doesn't mean you're "due" a win. Each pull has the same odds as the last (unless pity kicks in).
