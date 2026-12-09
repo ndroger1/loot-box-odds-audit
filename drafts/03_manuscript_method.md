@@ -32,12 +32,12 @@ Collection is automated and runs in three stages, each written in Python and rel
 
 ### 4.4 Automated coding
 
-Codes are assigned by a keyword dictionary and a set of rules applied to the collected text (`codebook/keyword_dictionary.csv`, `coding/rules.py`, version 0.2-draft). The dictionary holds odds terms ("drop rate", 확률, *kans*, *probabilité*, *Wahrscheinlichkeit* and others), loot box terms (loot box, gacha, card pack, 뽑기 and others), label terms, pity and guarantee terms, percentages and currency markers, in English, Korean, Dutch, French and German.
+Codes are assigned by a keyword dictionary and a set of rules applied to the collected text (`codebook/keyword_dictionary.csv`, `coding/rules.py`, version 0.3-draft). The dictionary holds odds terms ("drop rate", 확률, *kans*, *probabilité*, *Wahrscheinlichkeit* and others), loot box terms (loot box, gacha, card pack, 뽑기 and others), label terms, pity and guarantee terms, percentages and currency markers, in English, Korean, Dutch, French and German.
 
 The rules are deliberately conservative:
 
 - **Loot box present** is *yes* if any store label, loot box term or numeric odds is found; *no* only if both the store page and the publisher site were collected and every signal is absent; otherwise *unknown*.
-- **Odds disclosed** is *yes* only if an odds term appears within 300 characters of a percentage, so that a page that merely mentions "probability" does not count as a disclosure.
+- **Odds disclosed** is *yes* only if at least three distinct percentages appear within 300 characters of odds terms (five if the only odds terms nearby are broad ones such as "odds"), so that a page that merely mentions "probability", or gives a stray percentage beside it, does not count as a disclosure. (The first rule set required one percentage; §5.5 explains the change.)
 - **Clicks to odds** is the crawl depth of the shallowest page with numeric odds; odds on the store page count as zero clicks.
 - **Price-linked**, **market language** and **pity disclosed** describe the odds themselves and are *not applicable* when odds are not disclosed.
 - Two **dark-pattern candidates** are flagged for hand checking against the Gray et al. [2024] ontology: obstruction (three or more clicks to odds) and language barrier (odds not in the market's language).

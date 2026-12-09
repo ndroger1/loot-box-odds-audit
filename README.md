@@ -17,7 +17,7 @@ Top 50 grossing iPhone games in each market (200 title–market units). Listings
 ![App Store pilot: store-listing signals by market](figures/pilot_fig1_store_signals_by_market.png)
 
 - **No listing in any market showed loot box odds.**
-- **Publisher websites rarely showed odds.** A crawl of publishers' sites (7 December 2026) found candidate odds pages for 7 of 98 loot-box units with a known code (Korea 2 of 12, UK 1 of 30, US 1 of 26, Belgium 3 of 30), one to four clicks from the start page. The difference between regimes was not significant (p = .43), and the seven are candidates until hand-checked. Mean Public Disclosure Index scores (0–10) were 0.83 in Korea, 0.30 in Belgium, 0.08 in the US and 0.07 in the UK (p = .095).
+- **Publisher websites almost never showed odds.** A crawl of publishers' sites (7 December 2026) found odds for 2 of 93 loot-box units with a known code: Korea 1 of 11, UK 0 of 29, US 0 of 25, Belgium 1 of 28 (p = .40). The first rule set flagged seven; a hand check found five false positives, so numeric odds now need at least three rates near an odds term (rules 0.3-draft, `codebook/rule_revisions.md`).
 - **Apple's "Loot Boxes" advisory** appeared on 60% of top games in the UK, 56% in the US and 68% in Belgium, where paid loot boxes are formally banned. It is identical for the same game across markets, and Korean listings don't show it.
 - **Publishers' own descriptions** declared loot boxes more often in the UK (32%) and Belgium (40%) than in the US (18%). Four games declared them in the UK and Belgium but not in the US.
 - **Korean listings** used the statute's "contains probability-type items" notice (5 of 50), without giving rates.

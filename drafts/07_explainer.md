@@ -70,13 +70,13 @@ We started with the 50 top-earning games on the iPhone App Store in each country
 
 Next, on 7 December 2026, our program visited the game companies' own websites, following links from the home page the way a visitor would, and looked for pages that list odds. It reached the websites for 163 of the 200 games. Here's what it found:
 
-- **Odds were rare there too.** Of the 98 games with loot boxes that the program could classify, only **7** had a page showing odds: 2 of 12 in Korea, 1 of 30 in the UK, 1 of 26 in the US and 3 of 30 in Belgium.
-- **Korea did a little better, but not clearly.** Korea, the country with a law, had the highest share and the highest average score on our 0–10 disclosure scale. With numbers this small, though, the differences between countries could be down to chance.
-- **The odds took some finding.** The odds pages were one to four clicks from the company's home page (three, typically).
-- **Only one game linked chances to money.** Just one, in Korea, showed both what a pull costs and a pity guarantee.
-- **Language was a barrier in Belgium.** None of the three Belgian odds pages was in Dutch, French or German, Belgium's official languages.
+- **Odds were almost never there.** Of the 93 games with loot boxes that the program could classify, only **2** had a page showing odds: one in Korea and one in Belgium. None of the UK or US games did.
+- **No country stood out.** Korea, the country with a law, had one; Belgium, where paid loot boxes are supposed to be banned, had the other. With numbers this small, we can't say any set of rules works better.
+- **Neither linked chances to money.** Neither odds page showed what a pull costs next to the chances, or mentioned a pity guarantee.
+- **Language was a barrier in Belgium.** The Belgian odds page was in English, not in Dutch, French or German, Belgium's official languages.
+- **Computers can be fooled.** At first our program flagged seven "odds pages". When we opened them, five came from a news post, a blog post and a chess article that just had a percentage next to the word "probability". We tightened the rule, and we'll keep checking it by hand.
 
-Two cautions. Some of the seven "odds pages" may turn out to be false alarms (one is on a chess app's website and is probably not about loot boxes at all), and we haven't yet checked them by hand. And our program can't see inside the games, which is where Apple says the odds must appear. So these results say that **outside the game, before you've downloaded it, the odds are hard to find in every country**, whatever the rules are. They don't tell us what you'll see on the purchase screen itself.
+One caution: our program can't see inside the games, which is where Apple says the odds must appear. So these results say that **outside the game, before you've downloaded it, the odds are hard to find in every country**, whatever the rules are. They don't tell us what you'll see on the purchase screen itself.
 
 ## Why "where" matters as much as "whether"
 

@@ -1,6 +1,6 @@
 # Codebook (draft)
 
-> **Status: DRAFT.** These definitions match coding rules version `0.2-draft` (`coding/rules.py`). Review and approve them before the snapshot is coded. Log every change in `rule_revisions.md`.
+> **Status: DRAFT.** These definitions match coding rules version `0.3-draft` (`coding/rules.py`). Review and approve them before the snapshot is coded. Log every change in `rule_revisions.md`.
 
 Unit of analysis: one title on one platform in one market (one row of `data/interim/charts.csv`).
 
@@ -30,7 +30,7 @@ All categorical codes take `yes`, `no`, or `unknown`. `unknown` means the collec
 | `store_collected` | A store record was collected | No store record | – |
 | `store_label_random_items` | A label term (e.g. "Includes Random Items") appears in the store's label or description text | Store collected, no label term | Store not collected |
 | `store_lootbox_terms` | A loot box term appears in store text | Store collected, none found | Store not collected |
-| `store_odds_numeric` | An odds term appears within 300 characters of a percentage | Store collected, none found | Store not collected |
+| `store_odds_numeric` | At least 3 distinct percentages appear within 300 characters of odds terms (5 if those terms are all ones marked broad in the dictionary) | Store collected, none found | Store not collected |
 
 ## Publisher-site codes
 
@@ -40,7 +40,7 @@ A publisher page counts for a title only if the title's `title_key` appears in t
 |---|---|
 | `publisher_crawled` | The title's publisher site was crawled for this market |
 | `pub_odds_page` | A page about the title contains an odds term |
-| `pub_odds_numeric` | Such a page has an odds term within 300 characters of a percentage |
+| `pub_odds_numeric` | Such a page has at least 3 distinct percentages within 300 characters of odds terms (5 if those terms are all ones marked broad in the dictionary) |
 | `clicks_to_odds` | Crawl depth (links from the start page, breadth-first) of the shallowest page with numeric odds |
 | `pub_price`, `pub_language`, `pub_pity` | Price, language, and pity evidence from the publisher's numeric-odds pages (see "Codes that describe the odds"). Blank if the crawl found no numeric odds; `unknown` if not crawled |
 

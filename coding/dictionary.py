@@ -34,6 +34,16 @@ def patterns() -> dict[str, list[tuple[str, re.Pattern, str]]]:
     return out
 
 
+@lru_cache(maxsize=1)
+def broad_terms(category: str = "odds") -> frozenset[str]:
+    """Terms the dictionary's note marks as broad ("Broad; ..."): common in
+    ordinary prose, so rules ask for more evidence before trusting them."""
+    with DICTIONARY.open(encoding="utf-8") as fh:
+        return frozenset(row["term"] for row in csv.DictReader(fh)
+                         if row["category"] == category
+                         and row.get("note", "").strip().lower().startswith("broad"))
+
+
 def find_terms(text: str) -> dict[str, list[str]]:
     """Return the dictionary terms found in text, by category."""
     text = text or ""
