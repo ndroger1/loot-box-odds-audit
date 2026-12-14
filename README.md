@@ -2,7 +2,7 @@
 
 An empirical audit of how top-grossing video games show loot box odds to players in four markets with different rules: South Korea (legal mandate), the United Kingdom (industry self-regulation), the United States (platform rules and FTC enforcement), and Belgium (nominal ban). It covers mobile, PC, and console storefronts.
 
-SDS 570 capstone, Arizona State University.
+SDS 570 capstone, Arizona State University. AI tools were used in this project; see the [AI usage statement](#ai-usage-statement).
 
 ## Where to find each grading criterion
 
@@ -107,6 +107,44 @@ To run the whole pipeline in Google Colab, upload `colab/LootBoxAudit_Colab.ipyn
 - Every collector respects robots.txt, rate-limits its requests, and sends a User-Agent that names the project and a contact address.
 - Only public pages are collected. No logins, no player data, no reviews or other user-generated content.
 - Raw HTML is kept privately as evidence. Only derived codes are published, each with references to its private captures (`evidence_refs`) and the URL of any odds page found.
+
+## AI usage statement
+
+### Tools used
+
+- Claude (Anthropic), in the Claude Code desktop app with the Claude Opus 5.5 model, from November 18 to December 8, 2026. It edited files in the repository, ran the scripts and the Colab notebook, and made commits and pull requests. That is why 35 of the 58 commits list "Co-Authored-By: Claude Opus 5.5."
+- Claude was also used in October 2026 to come up with project ideas and find references.
+- Grammarly was used for wording and phrasing in Word documents.
+
+### What AI was used for, and who drafted it
+
+| Area | Who drafted it | What I did |
+|---|---|---|
+| Project ideas (Oct 18–19) | Claude suggested gaming-industry project ideas and wrote them up in the assignment format | I picked the ideas to develop and chose loot box disclosure |
+| Project plan / CLAUDE.md (research questions, markets, sample, methods) | Me. Claude helped with wording | I designed the research questions, markets, sample and methods |
+| Code: scrapers, coding rules, Disclosure Index, statistical tests, figures, notebooks, tests, Colab notebook, website | Claude wrote all of the code at my request and fixed bugs when runs failed | I asked for each feature, checked every run Claude did, and checked the notebook outputs at each step |
+| Data collection and analysis runs | Claude ran the pipeline and the Colab notebook, including the November 22 App Store pilot and the December 7 publisher crawl | I made the scope calls: App Store pilot only, Steam unlocked for the pilot, consoles on hold |
+| Store terms-of-use review | Claude read the store terms and drafted the review with a proposed decision for each store | I made the final decisions |
+| Hand check of the odds rule (rules 0.3-draft) | Me | I reviewed the seven units flagged as disclosing odds and found the five false positives. Claude then tightened the rule in the code |
+| Literature review and references | I found sources myself, and Claude found others. Claude drafted §2 and formatted the references in APA 7 | I verified every source Claude found |
+| Manuscript (§1–7), policy brief, lay narrative, public explainer, Appendix D | I wrote the original proposal. Claude wrote the full manuscript draft from it, the assignment instructions and the project results (Nov 22), then edited it Dec 6–8 | I directed and reviewed the edits |
+| README, commit messages, PR descriptions | Claude | Reviewed |
+| Presentation scripts and slides | Claude drafted scripts and slides at my request | I recorded the videos myself |
+
+Anything not listed in this table is my own work.
+
+### How I checked the output
+
+- Claude reran the pipeline and confirmed that every number in the manuscript matches the output. Offline tests (`pytest`) cover the collectors and the coding rules.
+- Claude checked volume, issue and page numbers in the references against Crossref.
+- I checked every run Claude did and the notebook outputs at each step.
+- I verified every source Claude found.
+- I did the hand check of the odds rule myself.
+- **Reading sources in full:** I read each source I cite in full.
+
+### Citation (APA)
+
+Anthropic. (2026). *Claude* (Claude Opus 5.5) [Large language model]. https://claude.ai
 
 ## License
 
